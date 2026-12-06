@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T08:36:48+00:00",
+  "generated_at": "2026-12-06T21:03:52+00:00",
   "season": 2026,
   "season_type": 2,
   "week": 13,
@@ -57,19 +57,19 @@
       45
     ]
   },
-  "previous_run": "2026-12-05T21:07:23+00:00",
+  "previous_run": "2026-12-06T08:36:48+00:00",
   "history_file": "history.json",
   "sources": {
     "odds_api": {
       "ok": true,
-      "events": 27,
-      "requests_remaining": "467",
-      "requests_used": "33"
+      "events": 13,
+      "requests_remaining": "464",
+      "requests_used": "36"
     },
     "kalshi": {
       "ok": true,
-      "markets": 56,
-      "events": 28
+      "markets": 52,
+      "events": 26
     },
     "polymarket": {
       "ok": false,
@@ -85,7 +85,7 @@
     },
     "weather": {
       "ok": true,
-      "games": 10
+      "games": 8
     },
     "action_network": {
       "ok": true,
@@ -113,35 +113,105 @@
         "game_id": "401873098",
         "matchup": "DET @ ATL",
         "pick": "DET",
-        "win_probability": 0.7385,
-        "confidence": "solid",
+        "win_probability": 0.9525,
+        "confidence": "strong",
         "live_upset_candidate": false,
         "qb_watch": true,
-        "moved": false,
+        "moved": true,
         "optimizer_flip": false,
-        "public_pick_pct": 0.97,
+        "public_pick_pct": 0.0,
         "high_leverage_play": false,
         "high_leverage_underdog": false
       },
       {
         "game_id": "401873100",
         "matchup": "JAX @ CHI",
-        "pick": "JAX",
-        "win_probability": 0.3958,
-        "confidence": "upset",
+        "pick": "CHI",
+        "win_probability": 0.9666,
+        "confidence": "strong",
         "live_upset_candidate": false,
-        "qb_watch": false,
-        "moved": false,
-        "optimizer_flip": true,
-        "public_pick_pct": 0.17,
-        "high_leverage_play": true,
+        "qb_watch": true,
+        "moved": true,
+        "optimizer_flip": false,
+        "public_pick_pct": 0.83,
+        "high_leverage_play": false,
         "high_leverage_underdog": false
       },
       {
         "game_id": "401873097",
         "matchup": "CIN @ CLE",
-        "pick": "CIN",
-        "win_probability": 0.753,
+        "pick": "CLE",
+        "win_probability": 0.9488,
+        "confidence": "strong",
+        "live_upset_candidate": false,
+        "qb_watch": true,
+        "moved": true,
+        "optimizer_flip": false,
+        "public_pick_pct": 0.04,
+        "high_leverage_play": false,
+        "high_leverage_underdog": false
+      },
+      {
+        "game_id": "401873102",
+        "matchup": "WSH @ TEN",
+        "pick": "TEN",
+        "win_probability": 0.9069,
+        "confidence": "strong",
+        "live_upset_candidate": false,
+        "qb_watch": true,
+        "moved": true,
+        "optimizer_flip": false,
+        "public_pick_pct": 0.0,
+        "high_leverage_play": false,
+        "high_leverage_underdog": false
+      },
+      {
+        "game_id": "401873099",
+        "matchup": "GB @ NO",
+        "pick": "GB",
+        "win_probability": 0.9554,
+        "confidence": "strong",
+        "live_upset_candidate": false,
+        "qb_watch": true,
+        "moved": true,
+        "optimizer_flip": false,
+        "public_pick_pct": 0.0,
+        "high_leverage_play": false,
+        "high_leverage_underdog": false
+      },
+      {
+        "game_id": "401873095",
+        "matchup": "SF @ NYG",
+        "pick": "SF",
+        "win_probability": 0.9583,
+        "confidence": "strong",
+        "live_upset_candidate": false,
+        "qb_watch": true,
+        "moved": true,
+        "optimizer_flip": false,
+        "public_pick_pct": 1.0,
+        "high_leverage_play": false,
+        "high_leverage_underdog": false
+      },
+      {
+        "game_id": "401873101",
+        "matchup": "LAC @ TB",
+        "pick": null,
+        "win_probability": null,
+        "confidence": null,
+        "live_upset_candidate": false,
+        "qb_watch": true,
+        "moved": false,
+        "optimizer_flip": false,
+        "public_pick_pct": null,
+        "high_leverage_play": false,
+        "high_leverage_underdog": false
+      },
+      {
+        "game_id": "401873103",
+        "matchup": "MIA @ DEN",
+        "pick": "DEN",
+        "win_probability": 0.9144,
         "confidence": "strong",
         "live_upset_candidate": false,
         "qb_watch": true,
@@ -152,80 +222,10 @@
         "high_leverage_underdog": false
       },
       {
-        "game_id": "401873102",
-        "matchup": "WSH @ TEN",
-        "pick": "TEN",
-        "win_probability": 0.3484,
-        "confidence": "upset",
-        "live_upset_candidate": false,
-        "qb_watch": false,
-        "moved": false,
-        "optimizer_flip": true,
-        "public_pick_pct": 0.05,
-        "high_leverage_play": true,
-        "high_leverage_underdog": false
-      },
-      {
-        "game_id": "401873099",
-        "matchup": "GB @ NO",
-        "pick": "GB",
-        "win_probability": 0.7158,
-        "confidence": "solid",
-        "live_upset_candidate": false,
-        "qb_watch": true,
-        "moved": false,
-        "optimizer_flip": false,
-        "public_pick_pct": 0.95,
-        "high_leverage_play": false,
-        "high_leverage_underdog": false
-      },
-      {
-        "game_id": "401873095",
-        "matchup": "SF @ NYG",
-        "pick": "SF",
-        "win_probability": 0.7596,
-        "confidence": "strong",
-        "live_upset_candidate": false,
-        "qb_watch": true,
-        "moved": false,
-        "optimizer_flip": false,
-        "public_pick_pct": 0.95,
-        "high_leverage_play": false,
-        "high_leverage_underdog": false
-      },
-      {
-        "game_id": "401873101",
-        "matchup": "LAC @ TB",
-        "pick": "TB",
-        "win_probability": 0.7143,
-        "confidence": "solid",
-        "live_upset_candidate": false,
-        "qb_watch": true,
-        "moved": false,
-        "optimizer_flip": false,
-        "public_pick_pct": 0.94,
-        "high_leverage_play": false,
-        "high_leverage_underdog": false
-      },
-      {
-        "game_id": "401873103",
-        "matchup": "MIA @ DEN",
-        "pick": "DEN",
-        "win_probability": 0.9138,
-        "confidence": "strong",
-        "live_upset_candidate": false,
-        "qb_watch": true,
-        "moved": false,
-        "optimizer_flip": false,
-        "public_pick_pct": 0.97,
-        "high_leverage_play": false,
-        "high_leverage_underdog": false
-      },
-      {
         "game_id": "401873104",
         "matchup": "PHI @ ARI",
         "pick": "PHI",
-        "win_probability": 0.6484,
+        "win_probability": 0.6558,
         "confidence": "solid",
         "live_upset_candidate": false,
         "qb_watch": true,
@@ -233,19 +233,19 @@
         "optimizer_flip": false,
         "public_pick_pct": 0.92,
         "high_leverage_play": false,
-        "high_leverage_underdog": true
+        "high_leverage_underdog": false
       },
       {
         "game_id": "401873106",
         "matchup": "CAR @ MIN",
         "pick": "MIN",
-        "win_probability": 0.7352,
+        "win_probability": 0.7239,
         "confidence": "solid",
         "live_upset_candidate": false,
-        "qb_watch": false,
+        "qb_watch": true,
         "moved": false,
         "optimizer_flip": false,
-        "public_pick_pct": 0.94,
+        "public_pick_pct": 0.93,
         "high_leverage_play": false,
         "high_leverage_underdog": false
       },
@@ -253,7 +253,7 @@
         "game_id": "401873105",
         "matchup": "BUF @ NE",
         "pick": "BUF",
-        "win_probability": 0.7919,
+        "win_probability": 0.7869,
         "confidence": "strong",
         "live_upset_candidate": false,
         "qb_watch": true,
@@ -266,22 +266,22 @@
       {
         "game_id": "401873107",
         "matchup": "HOU @ PIT",
-        "pick": "HOU",
-        "win_probability": 0.5487,
-        "confidence": "toss-up",
-        "live_upset_candidate": true,
+        "pick": "PIT",
+        "win_probability": 0.4548,
+        "confidence": "upset",
+        "live_upset_candidate": false,
         "qb_watch": false,
         "moved": false,
-        "optimizer_flip": false,
-        "public_pick_pct": 0.7,
-        "high_leverage_play": false,
-        "high_leverage_underdog": true
+        "optimizer_flip": true,
+        "public_pick_pct": 0.29,
+        "high_leverage_play": true,
+        "high_leverage_underdog": false
       },
       {
         "game_id": "401873108",
         "matchup": "DAL @ SEA",
         "pick": "SEA",
-        "win_probability": 0.7318,
+        "win_probability": 0.7347,
         "confidence": "solid",
         "live_upset_candidate": false,
         "qb_watch": true,
@@ -292,22 +292,7 @@
         "high_leverage_underdog": false
       }
     ],
-    "live_upset_candidates": [
-      {
-        "game_id": "401873107",
-        "matchup": "HOU @ PIT",
-        "pick": "HOU",
-        "win_probability": 0.5487,
-        "confidence": "toss-up",
-        "live_upset_candidate": true,
-        "qb_watch": false,
-        "moved": false,
-        "optimizer_flip": false,
-        "public_pick_pct": 0.7,
-        "high_leverage_play": false,
-        "high_leverage_underdog": true
-      }
-    ]
+    "live_upset_candidates": []
   },
   "optimizer": {
     "quota": 2,
@@ -315,34 +300,22 @@
       1.5,
       3.5
     ],
-    "eligible": 3,
+    "eligible": 1,
     "flipped": [
       {
         "rank": 1,
-        "game_id": "401873102",
-        "matchup": "WSH @ TEN",
-        "pick": "TEN",
-        "over": "WSH",
-        "spread": 3.5,
-        "underdog_leverage": 0.2984,
-        "win_probability": 0.3484,
-        "public_pick_pct": 0.05,
-        "expected_wins_cost": 0.3032
-      },
-      {
-        "rank": 2,
-        "game_id": "401873100",
-        "matchup": "JAX @ CHI",
-        "pick": "JAX",
-        "over": "CHI",
-        "spread": 3.0,
-        "underdog_leverage": 0.2258,
-        "win_probability": 0.3958,
-        "public_pick_pct": 0.17,
-        "expected_wins_cost": 0.2084
+        "game_id": "401873107",
+        "matchup": "HOU @ PIT",
+        "pick": "PIT",
+        "over": "HOU",
+        "spread": 2.0,
+        "underdog_leverage": 0.1648,
+        "win_probability": 0.4548,
+        "public_pick_pct": 0.29,
+        "expected_wins_cost": 0.0904
       }
     ],
-    "expected_wins_cost": 0.5116,
+    "expected_wins_cost": 0.0904,
     "note": null
   },
   "monday_night_football": [
@@ -466,6 +439,12 @@
             "detail": "inactive"
           },
           {
+            "name": "Davante Adams",
+            "position": "WR",
+            "status": "Injured Reserve",
+            "detail": "Adams (hamstring) isn't expected to be ready to return from injured reserve for the Rams' Week 14 game against the 49ers on Dec. 13, Ian Rap"
+          },
+          {
             "name": "Desjuan Johnson",
             "position": "DE",
             "status": "Out",
@@ -565,7 +544,7 @@
       "game_id": "401873098",
       "name": "Detroit Lions at Atlanta Falcons",
       "short_name": "DET @ ATL",
-      "status": "Scheduled",
+      "status": "In Progress",
       "completed": false,
       "neutral_site": false,
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
@@ -573,8 +552,8 @@
       "weekday_et": "Sunday",
       "is_monday_night": false,
       "result": {
-        "home_score": 0.0,
-        "away_score": 0.0,
+        "home_score": 9.0,
+        "away_score": 20.0,
         "winner": null,
         "final": false
       },
@@ -589,30 +568,23 @@
       "odds": {
         "odds_api_event_id": "c94419ba8fb818fc36a5b21b526aab75",
         "bookmakers_used": [
-          "draftkings",
-          "fanduel",
-          "lowvig",
-          "betonlineag",
-          "betus",
-          "betrivers",
           "mybookieag",
-          "betmgm",
-          "bovada"
+          "betmgm"
         ],
         "moneyline": {
-          "home": 260,
-          "away": -325,
-          "avg_hold_pct": 4.13
+          "home": 1061,
+          "away": -3373,
+          "avg_hold_pct": 5.73
         },
         "fair_moneyline": {
-          "home": 273,
-          "away": -273
+          "home": 1149,
+          "away": -1149
         },
         "spread": {
-          "home": 6.5,
-          "away": -6.5
+          "home": 7.5,
+          "away": -7.5
         },
-        "total": 53.5
+        "total": 32.0
       },
       "kalshi": {
         "event_ticker": "KXNFLGAME-26DEC06DETATL",
@@ -620,22 +592,22 @@
           {
             "ticker": "KXNFLGAME-26DEC06DETATL-ATL",
             "team": "ATL",
-            "yes_bid": 0.25,
-            "yes_ask": 0.26,
-            "no_bid": 0.74,
-            "no_ask": 0.75,
-            "yes_prob": 0.255,
+            "yes_bid": 0.01,
+            "yes_ask": 0.02,
+            "no_bid": 0.98,
+            "no_ask": 0.99,
+            "yes_prob": 0.015,
             "method": "bid_ask_midpoint",
             "volume": null
           },
           {
             "ticker": "KXNFLGAME-26DEC06DETATL-DET",
             "team": "DET",
-            "yes_bid": 0.74,
-            "yes_ask": 0.75,
-            "no_bid": 0.25,
-            "no_ask": 0.26,
-            "yes_prob": 0.745,
+            "yes_bid": 0.98,
+            "yes_ask": 0.99,
+            "no_bid": 0.01,
+            "no_ask": 0.02,
+            "yes_prob": 0.985,
             "method": "bid_ask_midpoint",
             "volume": null
           }
@@ -644,17 +616,17 @@
       "polymarket": null,
       "probabilities": {
         "sportsbook_vig_free": {
-          "home": 0.268,
-          "away": 0.732
+          "home": 0.0801,
+          "away": 0.9199
         },
         "kalshi": {
-          "home": 0.255,
-          "away": 0.745
+          "home": 0.015,
+          "away": 0.985
         },
         "polymarket": null,
         "combined": {
-          "home": 0.2615,
-          "away": 0.7385
+          "home": 0.0475,
+          "away": 0.9525
         },
         "weights": {
           "sportsbook": 0.5,
@@ -663,8 +635,8 @@
         }
       },
       "public_pct": {
-        "home": 0.03,
-        "away": 0.97
+        "home": 1.0,
+        "away": 0.0
       },
       "weather": {
         "roof": "dome",
@@ -673,22 +645,34 @@
       "injuries": {
         "home": [
           {
+            "name": "Jack Strand",
+            "position": "QB",
+            "status": "Out",
+            "detail": "Strand (coach's decision) is inactive but will serve as the emergency third quarterback against the Lions, Will McFadden of the Falcons' off"
+          },
+          {
             "name": "Michael Penix Jr.",
             "position": "QB",
-            "status": "Questionable",
-            "detail": "Head coach Kevin Stefanski said Friday that Penix is questionable for Sunday's game against the Lions due to a back injury, Marc Raimondi of"
+            "status": "Out",
+            "detail": "Penix (left shoulder) has been ruled out for the rest of Sunday's game versus the Lions, Tori McElhaney of the Falcons' official site report"
           },
           {
             "name": "Billy Bowman Jr.",
             "position": "CB",
             "status": "Out",
-            "detail": "Bowman (hamstring) has been ruled out for Sunday's game against the Lions, Tori McElhaney of the Falcons' official site reports."
+            "detail": "inactive"
           },
           {
-            "name": "Delarrin Turner-Yell",
+            "name": "Cameron Williams",
+            "position": "OL",
+            "status": "Out",
+            "detail": "inactive"
+          },
+          {
+            "name": "Darren Hall",
             "position": "S",
-            "status": "Injured Reserve",
-            "detail": "The Falcons placed Turner-Yell (wrist) on injured reserve Monday, Marc Raimondi of ESPN.com reports."
+            "status": "Out",
+            "detail": "inactive"
           },
           {
             "name": "Divine Deablo",
@@ -700,15 +684,27 @@
             "name": "Jahan Dotson",
             "position": "WR",
             "status": "Out",
-            "detail": "Dotson (hamstring) has been ruled out for Sunday's game against the Lions."
+            "detail": "inactive"
+          },
+          {
+            "name": "Robert Longerbeam",
+            "position": "CB",
+            "status": "Out",
+            "detail": "inactive"
           }
         ],
         "away": [
           {
+            "name": "Derrick Moore",
+            "position": "DE",
+            "status": "Out",
+            "detail": "Moore (ankle) is inactive for Sunday's game in Atlanta."
+          },
+          {
             "name": "Ennis Rakestraw Jr.",
             "position": "CB",
             "status": "Out",
-            "detail": "Rakestraw (shoulder) has been ruled out for Sunday's game against the Falcons."
+            "detail": "inactive"
           },
           {
             "name": "Isiah Pacheco",
@@ -723,57 +719,68 @@
             "detail": "Campbell (neck) continues to improve, but there is no set timetable for his return, Eric Woodyard of ESPN.com reported Monday."
           },
           {
+            "name": "Keith Abney II",
+            "position": "CB",
+            "status": "Out",
+            "detail": "inactive"
+          },
+          {
             "name": "Malcolm Rodriguez",
             "position": "LB",
             "status": "Injured Reserve",
             "detail": "Detroit placed Rodriguez (ankle) on injured reserve Saturday, Tim Twentyman of the Lions' official site reports."
           },
           {
-            "name": "Skyler Gill-Howard",
-            "position": "DT",
-            "status": "Injured Reserve",
-            "detail": "The Lions placed Gill-Howard (knee) on injured reserve Wednesday."
+            "name": "Nick Whiteside",
+            "position": "CB",
+            "status": "Out",
+            "detail": "inactive"
           }
         ],
         "qb_watch": [
           {
             "team": "ATL",
+            "name": "Jack Strand",
+            "status": "Out"
+          },
+          {
+            "team": "ATL",
             "name": "Michael Penix Jr.",
-            "status": "Questionable"
+            "status": "Out"
           }
         ]
       },
       "movement": {
-        "since": "2026-12-05T21:07:23+00:00",
-        "home_prob_change": 0.0004,
-        "notable": false,
-        "spread_change": 0.0,
-        "total_change": 0.0
+        "since": "2026-12-06T08:36:48+00:00",
+        "home_prob_change": -0.214,
+        "notable": true,
+        "spread_change": 1.0,
+        "total_change": -21.5
       },
       "trend": {
-        "points": 24,
+        "points": 25,
         "opened": 0.4175,
         "opened_at": "2026-11-24T10:43+00:00",
-        "now": 0.2615,
-        "since_open": -0.156,
-        "since_24h": -0.0013,
+        "now": 0.0475,
+        "since_open": -0.37,
+        "since_24h": -0.2141,
         "notable": true
       },
       "pick": {
         "team": "DET",
         "name": "Detroit Lions",
-        "win_probability": 0.7385,
-        "confidence": "solid",
+        "win_probability": 0.9525,
+        "confidence": "strong",
         "coin_flip": false,
         "underdog": "ATL",
-        "underdog_win_probability": 0.2615,
+        "underdog_win_probability": 0.0475,
         "live_upset_candidate": false,
         "upset_note": null,
-        "public_pick_pct": 0.97,
-        "leverage": -0.2315,
+        "public_pick_pct": 0.0,
+        "leverage": 0.9525,
         "high_leverage_play": false,
-        "underdog_public_pct": 0.03,
-        "underdog_leverage": 0.2315,
+        "underdog_public_pct": 1.0,
+        "underdog_leverage": -0.9525,
         "high_leverage_underdog": false
       }
     },
@@ -781,7 +788,7 @@
       "game_id": "401873100",
       "name": "Jacksonville Jaguars at Chicago Bears",
       "short_name": "JAX @ CHI",
-      "status": "Scheduled",
+      "status": "In Progress",
       "completed": false,
       "neutral_site": false,
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
@@ -789,8 +796,8 @@
       "weekday_et": "Sunday",
       "is_monday_night": false,
       "result": {
-        "home_score": 0.0,
-        "away_score": 0.0,
+        "home_score": 20.0,
+        "away_score": 9.0,
         "winner": null,
         "final": false
       },
@@ -805,30 +812,23 @@
       "odds": {
         "odds_api_event_id": "0236f9aa68d65ea03bd1ca025b749c20",
         "bookmakers_used": [
-          "draftkings",
           "fanduel",
-          "lowvig",
-          "betonlineag",
-          "betus",
-          "betrivers",
-          "mybookieag",
-          "betmgm",
           "bovada"
         ],
         "moneyline": {
-          "home": -169,
-          "away": 143,
-          "avg_hold_pct": 3.86
+          "home": -4843,
+          "away": 1585,
+          "avg_hold_pct": 3.91
         },
         "fair_moneyline": {
-          "home": -152,
-          "away": 152
+          "home": -1663,
+          "away": 1663
         },
         "spread": {
-          "home": -3.0,
-          "away": 3.0
+          "home": -10.5,
+          "away": 10.5
         },
-        "total": 43.5
+        "total": 31.0
       },
       "kalshi": {
         "event_ticker": "KXNFLGAME-26DEC06JACCHI",
@@ -836,23 +836,23 @@
           {
             "ticker": "KXNFLGAME-26DEC06JACCHI-CHI",
             "team": "CHI",
-            "yes_bid": 0.6,
-            "yes_ask": 0.61,
-            "no_bid": 0.39,
-            "no_ask": 0.4,
-            "yes_prob": 0.605,
-            "method": "bid_ask_midpoint",
+            "yes_bid": 0.99,
+            "yes_ask": 1.0,
+            "no_bid": 0.0,
+            "no_ask": 0.01,
+            "yes_prob": 0.99,
+            "method": "last_price",
             "volume": null
           },
           {
             "ticker": "KXNFLGAME-26DEC06JACCHI-JAC",
             "team": "JAX",
-            "yes_bid": 0.39,
-            "yes_ask": 0.4,
-            "no_bid": 0.6,
-            "no_ask": 0.61,
-            "yes_prob": 0.395,
-            "method": "bid_ask_midpoint",
+            "yes_bid": 0.0,
+            "yes_ask": 0.01,
+            "no_bid": 0.99,
+            "no_ask": 1.0,
+            "yes_prob": 0.01,
+            "method": "last_price",
             "volume": null
           }
         ]
@@ -860,17 +860,17 @@
       "polymarket": null,
       "probabilities": {
         "sportsbook_vig_free": {
-          "home": 0.6034,
-          "away": 0.3966
+          "home": 0.9433,
+          "away": 0.0567
         },
         "kalshi": {
-          "home": 0.605,
-          "away": 0.395
+          "home": 0.99,
+          "away": 0.01
         },
         "polymarket": null,
         "combined": {
-          "home": 0.6042,
-          "away": 0.3958
+          "home": 0.9666,
+          "away": 0.0334
         },
         "weights": {
           "sportsbook": 0.5,
@@ -883,16 +883,22 @@
         "away": 0.17
       },
       "weather": {
-        "summary": "Rain",
-        "icon": "🌧️",
-        "temp_f": 50,
+        "summary": "Light rain",
+        "icon": "🌦️",
+        "temp_f": 49,
         "wind_mph": 10,
-        "precip_pct": 98,
+        "precip_pct": 96,
         "roof": "open",
         "rough": false
       },
       "injuries": {
         "home": [
+          {
+            "name": "Case Keenum",
+            "position": "QB",
+            "status": "Out",
+            "detail": "Keenum (coach's decision) is inactive but will serve as Chicago's emergency third quarterback Sunday versus the Jaguars."
+          },
           {
             "name": "Coby Bryant",
             "position": "S",
@@ -903,16 +909,46 @@
             "name": "Colston Loveland",
             "position": "TE",
             "status": "Out",
-            "detail": "Coach Ben Johnson said Monday that Loveland (knee) should be able to return to action at some point this season, Courtney Cronin of ESPN.com"
+            "detail": "inactive"
           },
           {
             "name": "Hayden Large",
             "position": "TE",
             "status": "Injured Reserve",
             "detail": "Large (abdomen) has been downgraded from questionable to out for Sunday's game against the Jaguars."
+          },
+          {
+            "name": "Jayden Loving",
+            "position": "DT",
+            "status": "Out",
+            "detail": "inactive"
+          },
+          {
+            "name": "Jordan McFadden",
+            "position": "G",
+            "status": "Out",
+            "detail": "inactive"
+          },
+          {
+            "name": "Keyshaun Elliott",
+            "position": "LB",
+            "status": "Out",
+            "detail": "inactive"
+          },
+          {
+            "name": "Kyler Gordon",
+            "position": "CB",
+            "status": "Out",
+            "detail": "Gordon (shoulder) is inactive for Sunday's game against the Jaguars."
           }
         ],
         "away": [
+          {
+            "name": "Albert Regis",
+            "position": "DT",
+            "status": "Out",
+            "detail": "inactive"
+          },
           {
             "name": "B.J. Green II",
             "position": "DE",
@@ -923,13 +959,19 @@
             "name": "Bhayshul Tuten",
             "position": "RB",
             "status": "Out",
-            "detail": "Tuten (ankle) wasn't spotted at Friday's practice, Ryan O'Halloran of The Florida Times-Union reports."
+            "detail": "inactive"
           },
           {
             "name": "Brenton Strange",
             "position": "TE",
             "status": "Out",
-            "detail": "Strange (concussion) has been ruled out for Sunday's game against the Bears, SI.com's John Shipley reports."
+            "detail": "inactive"
+          },
+          {
+            "name": "Jalen Huskey",
+            "position": "S",
+            "status": "Out",
+            "detail": "inactive"
           },
           {
             "name": "Jarrian Jones",
@@ -938,72 +980,65 @@
             "detail": "The Jaguars placed Jones on injured reserve Friday."
           },
           {
+            "name": "Kaevon Merriweather",
+            "position": "S",
+            "status": "Out",
+            "detail": "Merriweather (foot) is inactive for Sunday's game against the Bears."
+          },
+          {
             "name": "Parker Washington",
             "position": "WR",
             "status": "Out",
-            "detail": "Washington (shoulder) wasn't spotted at practice Friday, Ryan O'Halloran of the Florida Times-Union reports."
-          },
-          {
-            "name": "Walker Little",
-            "position": "OT",
-            "status": "Injured Reserve",
-            "detail": "The Jaguars placed Little (knee) on injured reserve Friday."
-          },
-          {
-            "name": "Wyatt Milum",
-            "position": "G",
-            "status": "Out",
-            "detail": "Milum (concussion) is out for Sunday's game against the Bears."
+            "detail": "inactive"
           }
         ],
-        "qb_watch": null
+        "qb_watch": [
+          {
+            "team": "CHI",
+            "name": "Case Keenum",
+            "status": "Out"
+          }
+        ]
       },
       "movement": {
-        "since": "2026-12-05T21:07:23+00:00",
-        "home_prob_change": 0.0009,
-        "notable": false,
-        "spread_change": 0.0,
-        "total_change": 0.0
+        "since": "2026-12-06T08:36:48+00:00",
+        "home_prob_change": 0.3624,
+        "notable": true,
+        "spread_change": -7.5,
+        "total_change": -12.5
       },
       "trend": {
-        "points": 25,
+        "points": 26,
         "opened": 0.6939,
         "opened_at": "2026-11-24T10:43+00:00",
-        "now": 0.6042,
-        "since_open": -0.0897,
-        "since_24h": 0.0027,
+        "now": 0.9666,
+        "since_open": 0.2727,
+        "since_24h": 0.3645,
         "notable": true
       },
       "pick": {
-        "team": "JAX",
-        "name": "Jacksonville Jaguars",
-        "win_probability": 0.3958,
-        "confidence": "upset",
+        "team": "CHI",
+        "name": "Chicago Bears",
+        "win_probability": 0.9666,
+        "confidence": "strong",
         "coin_flip": false,
-        "underdog": "CHI",
-        "underdog_win_probability": 0.6042,
+        "underdog": "JAX",
+        "underdog_win_probability": 0.0334,
         "live_upset_candidate": false,
         "upset_note": null,
-        "public_pick_pct": 0.17,
-        "leverage": 0.2258,
-        "high_leverage_play": true,
-        "underdog_public_pct": 0.83,
-        "underdog_leverage": -0.2258,
-        "high_leverage_underdog": false,
-        "optimizer_flip": true,
-        "optimizer": {
-          "rank": 2,
-          "chalk_team": "CHI",
-          "chalk_win_probability": 0.6042,
-          "expected_wins_cost": 0.2084
-        }
+        "public_pick_pct": 0.83,
+        "leverage": 0.1366,
+        "high_leverage_play": false,
+        "underdog_public_pct": 0.17,
+        "underdog_leverage": -0.1366,
+        "high_leverage_underdog": false
       }
     },
     {
       "game_id": "401873097",
       "name": "Cincinnati Bengals at Cleveland Browns",
       "short_name": "CIN @ CLE",
-      "status": "Scheduled",
+      "status": "In Progress",
       "completed": false,
       "neutral_site": false,
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
@@ -1011,8 +1046,8 @@
       "weekday_et": "Sunday",
       "is_monday_night": false,
       "result": {
-        "home_score": 0.0,
-        "away_score": 0.0,
+        "home_score": 24.0,
+        "away_score": 10.0,
         "winner": null,
         "final": false
       },
@@ -1027,30 +1062,24 @@
       "odds": {
         "odds_api_event_id": "b447fab53534af892f98a74eae26c1c6",
         "bookmakers_used": [
-          "draftkings",
           "fanduel",
-          "lowvig",
-          "betonlineag",
-          "betus",
-          "betrivers",
           "mybookieag",
-          "betmgm",
           "bovada"
         ],
         "moneyline": {
-          "home": 288,
-          "away": -360,
-          "avg_hold_pct": 4.12
+          "home": -1667,
+          "away": 650,
+          "avg_hold_pct": 5.3
         },
         "fair_moneyline": {
-          "home": 301,
-          "away": -301
+          "home": -983,
+          "away": 983
         },
         "spread": {
-          "home": 7.0,
-          "away": -7.0
+          "home": -15.5,
+          "away": 15.5
         },
-        "total": 40.0
+        "total": 40.5
       },
       "kalshi": {
         "event_ticker": "KXNFLGAME-26DEC06CINCLE",
@@ -1058,23 +1087,23 @@
           {
             "ticker": "KXNFLGAME-26DEC06CINCLE-CLE",
             "team": "CLE",
-            "yes_bid": 0.24,
-            "yes_ask": 0.25,
-            "no_bid": 0.75,
-            "no_ask": 0.76,
-            "yes_prob": 0.245,
-            "method": "bid_ask_midpoint",
+            "yes_bid": 0.99,
+            "yes_ask": 1.0,
+            "no_bid": 0.0,
+            "no_ask": 0.01,
+            "yes_prob": 0.99,
+            "method": "last_price",
             "volume": null
           },
           {
             "ticker": "KXNFLGAME-26DEC06CINCLE-CIN",
             "team": "CIN",
-            "yes_bid": 0.75,
-            "yes_ask": 0.76,
-            "no_bid": 0.24,
-            "no_ask": 0.25,
-            "yes_prob": 0.755,
-            "method": "bid_ask_midpoint",
+            "yes_bid": 0.0,
+            "yes_ask": 0.01,
+            "no_bid": 0.99,
+            "no_ask": 1.0,
+            "yes_prob": 0.01,
+            "method": "last_price",
             "volume": null
           }
         ]
@@ -1082,17 +1111,17 @@
       "polymarket": null,
       "probabilities": {
         "sportsbook_vig_free": {
-          "home": 0.2491,
-          "away": 0.7509
+          "home": 0.9076,
+          "away": 0.0924
         },
         "kalshi": {
-          "home": 0.245,
-          "away": 0.755
+          "home": 0.99,
+          "away": 0.01
         },
         "polymarket": null,
         "combined": {
-          "home": 0.247,
-          "away": 0.753
+          "home": 0.9488,
+          "away": 0.0512
         },
         "weights": {
           "sportsbook": 0.5,
@@ -1105,11 +1134,11 @@
         "away": 0.96
       },
       "weather": {
-        "summary": "Heavy drizzle",
-        "icon": "🌧️",
-        "temp_f": 56,
-        "wind_mph": 10,
-        "precip_pct": 50,
+        "summary": "Overcast",
+        "icon": "☁️",
+        "temp_f": 59,
+        "wind_mph": 11,
+        "precip_pct": 38,
         "roof": "open",
         "rough": false
       },
@@ -1119,33 +1148,87 @@
             "name": "Deshaun Watson",
             "position": "QB",
             "status": "Injured Reserve",
-            "detail": "Watson is expected to be sidelined for the entire 2027 season while recovering from multiple knee surgeries, Tom Pelissero of Netflix report"
+            "detail": "Watson, who underwent surgery Monday to repair a tibial plateau fracture and a torn LCL in his left knee, is slated to have a second operati"
+          },
+          {
+            "name": "Taylen Green",
+            "position": "QB",
+            "status": "Out",
+            "detail": "Green (coach's decision) is inactive but will serve as the emergency third quarterback against the Bengals on Sunday, Kelsey Russo of the Br"
           },
           {
             "name": "Derek Barnett",
             "position": "DE",
             "status": "Out",
-            "detail": "Barnett (hamstring) has been ruled out for Sunday's game against the Bengals, Scott Petrak of the Elyria Chronicle-Telegram reports."
+            "detail": "inactive"
+          },
+          {
+            "name": "Jimmy Horn Jr.",
+            "position": "WR",
+            "status": "Out",
+            "detail": "The Browns elevated Horn from the practice squad to the active roster Saturday."
+          },
+          {
+            "name": "Justin Jefferson",
+            "position": "LB",
+            "status": "Out",
+            "detail": "inactive"
           },
           {
             "name": "Malachi Corley",
             "position": "WR",
             "status": "Out",
-            "detail": "Corley (quadriceps) has been ruled out for Sunday's game against the Bengals, Scott Petrak of the Elyria Chronicle-Telegram reports."
+            "detail": "inactive"
+          },
+          {
+            "name": "Noah Igbinoghene",
+            "position": "CB",
+            "status": "Out",
+            "detail": "inactive"
+          },
+          {
+            "name": "Parker Brailsford",
+            "position": "C",
+            "status": "Out",
+            "detail": "inactive"
           }
         ],
         "away": [
           {
-            "name": "Joe Burrow",
-            "position": "QB",
-            "status": "Questionable",
-            "detail": "Burrow (ankle) is expected to play Sunday against the Browns, Geoff Hobson of the Bengals' official site reports."
+            "name": "Brian Parker II",
+            "position": "OT",
+            "status": "Out",
+            "detail": "inactive"
+          },
+          {
+            "name": "Connor Lew",
+            "position": "C",
+            "status": "Out",
+            "detail": "inactive"
           },
           {
             "name": "Demetrius Knight Jr.",
             "position": "LB",
             "status": "Out",
             "detail": "Knight (knee) has been downgraded from questionable to out for Sunday's game against the Browns."
+          },
+          {
+            "name": "Jalen Davis",
+            "position": "CB",
+            "status": "Out",
+            "detail": "inactive"
+          },
+          {
+            "name": "Landon Robinson",
+            "position": "DT",
+            "status": "Out",
+            "detail": "inactive"
+          },
+          {
+            "name": "Tee Higgins",
+            "position": "WR",
+            "status": "Out",
+            "detail": "Higgins (hamstring) is inactive for Sunday's game against the Browns, Jay Morrison of SI.com reports."
           }
         ],
         "qb_watch": [
@@ -1155,43 +1238,43 @@
             "status": "Injured Reserve"
           },
           {
-            "team": "CIN",
-            "name": "Joe Burrow",
-            "status": "Questionable"
+            "team": "CLE",
+            "name": "Taylen Green",
+            "status": "Out"
           }
         ]
       },
       "movement": {
-        "since": "2026-12-05T21:07:23+00:00",
-        "home_prob_change": -0.0022,
-        "notable": false,
-        "spread_change": 0.0,
-        "total_change": -0.5
+        "since": "2026-12-06T08:36:48+00:00",
+        "home_prob_change": 0.7018,
+        "notable": true,
+        "spread_change": -22.5,
+        "total_change": 0.5
       },
       "trend": {
-        "points": 25,
+        "points": 26,
         "opened": 0.91,
         "opened_at": "2026-11-24T10:43+00:00",
-        "now": 0.247,
-        "since_open": -0.663,
-        "since_24h": -0.0001,
+        "now": 0.9488,
+        "since_open": 0.0388,
+        "since_24h": 0.7008,
         "notable": true
       },
       "pick": {
-        "team": "CIN",
-        "name": "Cincinnati Bengals",
-        "win_probability": 0.753,
+        "team": "CLE",
+        "name": "Cleveland Browns",
+        "win_probability": 0.9488,
         "confidence": "strong",
         "coin_flip": false,
-        "underdog": "CLE",
-        "underdog_win_probability": 0.247,
+        "underdog": "CIN",
+        "underdog_win_probability": 0.0512,
         "live_upset_candidate": false,
         "upset_note": null,
-        "public_pick_pct": 0.96,
-        "leverage": -0.207,
+        "public_pick_pct": 0.04,
+        "leverage": 0.9088,
         "high_leverage_play": false,
-        "underdog_public_pct": 0.04,
-        "underdog_leverage": 0.207,
+        "underdog_public_pct": 0.96,
+        "underdog_leverage": -0.9088,
         "high_leverage_underdog": false
       }
     },
@@ -1199,18 +1282,18 @@
       "game_id": "401873102",
       "name": "Washington Commanders at Tennessee Titans",
       "short_name": "WSH @ TEN",
-      "status": "Scheduled",
-      "completed": false,
+      "status": "Final",
+      "completed": true,
       "neutral_site": false,
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "kickoff_et": "2026-12-06T13:00:00-05:00",
       "weekday_et": "Sunday",
       "is_monday_night": false,
       "result": {
-        "home_score": 0.0,
-        "away_score": 0.0,
-        "winner": null,
-        "final": false
+        "home_score": 27.0,
+        "away_score": 20.0,
+        "winner": "TEN",
+        "final": true
       },
       "home": {
         "abbr": "TEN",
@@ -1223,99 +1306,64 @@
       "odds": {
         "odds_api_event_id": "ae3429e95ee704c7fd001cade20072d0",
         "bookmakers_used": [
-          "draftkings",
-          "betus",
           "fanduel",
-          "lowvig",
-          "betonlineag",
           "betrivers",
           "mybookieag",
           "betmgm",
           "bovada"
         ],
         "moneyline": {
-          "home": 176,
-          "away": -210,
-          "avg_hold_pct": 4.07
+          "home": -2500,
+          "away": 900,
+          "avg_hold_pct": 6.13
         },
         "fair_moneyline": {
-          "home": 184,
-          "away": -184
+          "home": -974,
+          "away": 974
         },
         "spread": {
-          "home": 3.5,
-          "away": -3.5
+          "home": -6.5,
+          "away": 6.5
         },
-        "total": 42.0
+        "total": 47.5
       },
-      "kalshi": {
-        "event_ticker": "KXNFLGAME-26DEC06WASTEN",
-        "markets": [
-          {
-            "ticker": "KXNFLGAME-26DEC06WASTEN-TEN",
-            "team": "TEN",
-            "yes_bid": 0.34,
-            "yes_ask": 0.35,
-            "no_bid": 0.65,
-            "no_ask": 0.66,
-            "yes_prob": 0.345,
-            "method": "bid_ask_midpoint",
-            "volume": null
-          },
-          {
-            "ticker": "KXNFLGAME-26DEC06WASTEN-WAS",
-            "team": "WSH",
-            "yes_bid": 0.65,
-            "yes_ask": 0.66,
-            "no_bid": 0.34,
-            "no_ask": 0.35,
-            "yes_prob": 0.655,
-            "method": "bid_ask_midpoint",
-            "volume": null
-          }
-        ]
-      },
+      "kalshi": null,
       "polymarket": null,
       "probabilities": {
         "sportsbook_vig_free": {
-          "home": 0.3519,
-          "away": 0.6481
+          "home": 0.9069,
+          "away": 0.0931
         },
-        "kalshi": {
-          "home": 0.345,
-          "away": 0.655
-        },
+        "kalshi": null,
         "polymarket": null,
         "combined": {
-          "home": 0.3484,
-          "away": 0.6516
+          "home": 0.9069,
+          "away": 0.0931
         },
         "weights": {
-          "sportsbook": 0.5,
-          "kalshi": 0.5,
+          "sportsbook": 1.0,
+          "kalshi": 0.0,
           "polymarket": 0.0
         }
       },
       "public_pct": {
-        "home": 0.05,
-        "away": 0.95
+        "home": 0.0,
+        "away": 1.0
       },
-      "weather": {
-        "summary": "Light rain",
-        "icon": "🌦️",
-        "temp_f": 67,
-        "wind_mph": 7,
-        "precip_pct": 98,
-        "roof": "open",
-        "rough": false
-      },
+      "weather": null,
       "injuries": {
         "home": [
+          {
+            "name": "Alontae Taylor",
+            "position": "CB",
+            "status": "Out",
+            "detail": "Taylor (neck) is inactive for Sunday's game against the Commanders."
+          },
           {
             "name": "Chandler Zavala",
             "position": "G",
             "status": "Out",
-            "detail": "Zavala (hamstring) is out for Sunday's game against the Commanders."
+            "detail": "inactive"
           },
           {
             "name": "Chimere Dike",
@@ -1327,16 +1375,46 @@
             "name": "Dan Moore Jr.",
             "position": "OT",
             "status": "Out",
-            "detail": "Moore (biceps) has been ruled out ahead of Sunday's game against the Commanders, Jim Wyatt of the Titans' official site reports."
+            "detail": "inactive"
           },
           {
             "name": "Jackson Slater",
             "position": "G",
             "status": "Injured Reserve",
             "detail": "Slater (foot) is officially listed as out for Sunday's game versus the Commanders, Jim Wyatt of the Titans' official site reports."
+          },
+          {
+            "name": "Jaylon Jones",
+            "position": "CB",
+            "status": "Out",
+            "detail": "inactive"
+          },
+          {
+            "name": "John Franklin-Myers",
+            "position": "DE",
+            "status": "Out",
+            "detail": "Franklin-Myers (back) is inactive for Sunday's game against the Commanders."
+          },
+          {
+            "name": "Terrell Burgess",
+            "position": "S",
+            "status": "Out",
+            "detail": "Burgess (knee) is inactive for Sunday's game against Washington."
           }
         ],
         "away": [
+          {
+            "name": "Athan Kaliakmanis",
+            "position": "QB",
+            "status": "Out",
+            "detail": "Kaliakmanis (coach's decision) is inactive but will serve as the Commanders' emergency third quarterback against the Titans on Sunday."
+          },
+          {
+            "name": "Jayden Daniels",
+            "position": "QB",
+            "status": "Out",
+            "detail": "The Commanders downgraded Daniels (ankle) to out for the remainder of Sunday's game against the Titans, Ralph Vacchiano of FoxSports.com rep"
+          },
           {
             "name": "Ale Kaho",
             "position": "LB",
@@ -1347,69 +1425,85 @@
             "name": "Amik Robertson",
             "position": "CB",
             "status": "Out",
-            "detail": "Robertson (ankle) has been ruled out for Sunday's game against the Titans, Nicki Jhabvala of The Athletic reports."
+            "detail": "inactive"
           },
           {
             "name": "Antonio Williams",
             "position": "WR",
             "status": "Out",
-            "detail": "Williams (knee) underwent meniscus surgery Tuesday, Nicki Jhabvala of The Athletic reports."
+            "detail": "inactive"
+          },
+          {
+            "name": "Esa Pole",
+            "position": "OT",
+            "status": "Out",
+            "detail": "inactive"
           },
           {
             "name": "Luke McCaffrey",
             "position": "WR",
             "status": "Out",
-            "detail": "McCaffrey (neck) has been ruled out ahead of Sunday's game against the Titans, Zach Selby of the Commanders' official site reports."
+            "detail": "inactive"
+          },
+          {
+            "name": "Robert Henry Jr.",
+            "position": "RB",
+            "status": "Out",
+            "detail": "Henry (coach's decision) is inactive for Sunday's game against the Titans."
           }
         ],
-        "qb_watch": null
+        "qb_watch": [
+          {
+            "team": "WSH",
+            "name": "Athan Kaliakmanis",
+            "status": "Out"
+          },
+          {
+            "team": "WSH",
+            "name": "Jayden Daniels",
+            "status": "Out"
+          }
+        ]
       },
       "movement": {
-        "since": "2026-12-05T21:07:23+00:00",
-        "home_prob_change": 0.0,
-        "notable": false,
-        "spread_change": 0.0,
-        "total_change": -0.5
+        "since": "2026-12-06T08:36:48+00:00",
+        "home_prob_change": 0.5585,
+        "notable": true,
+        "spread_change": -10.0,
+        "total_change": 5.5
       },
       "trend": {
-        "points": 23,
+        "points": 24,
         "opened": 0.239,
         "opened_at": "2026-11-24T10:43+00:00",
-        "now": 0.3484,
-        "since_open": 0.1094,
-        "since_24h": 0.0002,
+        "now": 0.9069,
+        "since_open": 0.6679,
+        "since_24h": 0.5591,
         "notable": true
       },
       "pick": {
         "team": "TEN",
         "name": "Tennessee Titans",
-        "win_probability": 0.3484,
-        "confidence": "upset",
+        "win_probability": 0.9069,
+        "confidence": "strong",
         "coin_flip": false,
         "underdog": "WSH",
-        "underdog_win_probability": 0.6516,
+        "underdog_win_probability": 0.0931,
         "live_upset_candidate": false,
         "upset_note": null,
-        "public_pick_pct": 0.05,
-        "leverage": 0.2984,
-        "high_leverage_play": true,
-        "underdog_public_pct": 0.95,
-        "underdog_leverage": -0.2984,
-        "high_leverage_underdog": false,
-        "optimizer_flip": true,
-        "optimizer": {
-          "rank": 1,
-          "chalk_team": "WSH",
-          "chalk_win_probability": 0.6516,
-          "expected_wins_cost": 0.3032
-        }
+        "public_pick_pct": 0.0,
+        "leverage": 0.9069,
+        "high_leverage_play": false,
+        "underdog_public_pct": 1.0,
+        "underdog_leverage": -0.9069,
+        "high_leverage_underdog": false
       }
     },
     {
       "game_id": "401873099",
       "name": "Green Bay Packers at New Orleans Saints",
       "short_name": "GB @ NO",
-      "status": "Scheduled",
+      "status": "In Progress",
       "completed": false,
       "neutral_site": false,
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
@@ -1417,8 +1511,8 @@
       "weekday_et": "Sunday",
       "is_monday_night": false,
       "result": {
-        "home_score": 0.0,
-        "away_score": 0.0,
+        "home_score": 20.0,
+        "away_score": 33.0,
         "winner": null,
         "final": false
       },
@@ -1433,30 +1527,23 @@
       "odds": {
         "odds_api_event_id": "1ccb61b811b7aae4270df22a67e6459f",
         "bookmakers_used": [
-          "draftkings",
-          "betus",
-          "fanduel",
-          "lowvig",
-          "betonlineag",
-          "betrivers",
           "mybookieag",
-          "betmgm",
           "bovada"
         ],
         "moneyline": {
-          "home": 226,
-          "away": -275,
-          "avg_hold_pct": 4.07
+          "home": 1082,
+          "away": -5000,
+          "avg_hold_pct": 6.5
         },
         "fair_moneyline": {
-          "home": 241,
-          "away": -241
+          "home": 1163,
+          "away": -1163
         },
         "spread": {
-          "home": 6.0,
-          "away": -6.0
+          "home": 13.5,
+          "away": -13.5
         },
-        "total": 43.5
+        "total": 56.5
       },
       "kalshi": {
         "event_ticker": "KXNFLGAME-26DEC06GBNO",
@@ -1464,23 +1551,23 @@
           {
             "ticker": "KXNFLGAME-26DEC06GBNO-NO",
             "team": "NO",
-            "yes_bid": 0.27,
-            "yes_ask": 0.28,
-            "no_bid": 0.72,
-            "no_ask": 0.73,
-            "yes_prob": 0.275,
-            "method": "bid_ask_midpoint",
+            "yes_bid": 0.0,
+            "yes_ask": 0.01,
+            "no_bid": 0.99,
+            "no_ask": 1.0,
+            "yes_prob": 0.01,
+            "method": "last_price",
             "volume": null
           },
           {
             "ticker": "KXNFLGAME-26DEC06GBNO-GB",
             "team": "GB",
-            "yes_bid": 0.72,
-            "yes_ask": 0.73,
-            "no_bid": 0.27,
-            "no_ask": 0.28,
-            "yes_prob": 0.725,
-            "method": "bid_ask_midpoint",
+            "yes_bid": 0.99,
+            "yes_ask": 1.0,
+            "no_bid": 0.0,
+            "no_ask": 0.01,
+            "yes_prob": 0.99,
+            "method": "last_price",
             "volume": null
           }
         ]
@@ -1488,17 +1575,17 @@
       "polymarket": null,
       "probabilities": {
         "sportsbook_vig_free": {
-          "home": 0.2935,
-          "away": 0.7065
+          "home": 0.0792,
+          "away": 0.9208
         },
         "kalshi": {
-          "home": 0.275,
-          "away": 0.725
+          "home": 0.01,
+          "away": 0.99
         },
         "polymarket": null,
         "combined": {
-          "home": 0.2842,
-          "away": 0.7158
+          "home": 0.0446,
+          "away": 0.9554
         },
         "weights": {
           "sportsbook": 0.5,
@@ -1507,8 +1594,8 @@
         }
       },
       "public_pct": {
-        "home": 0.05,
-        "away": 0.95
+        "home": 1.0,
+        "away": 0.0
       },
       "weather": {
         "roof": "dome",
@@ -1520,15 +1607,87 @@
             "name": "Tyler Shough",
             "position": "QB",
             "status": "Out",
-            "detail": "Saints coach Kellen Moore said Wednesday that Shough (shoulder) is uncertain to return this season but won't be placed on injured reserve fo"
+            "detail": "inactive"
+          },
+          {
+            "name": "Asim Richards",
+            "position": "OT",
+            "status": "Out",
+            "detail": "inactive"
+          },
+          {
+            "name": "Easton Kilty",
+            "position": "OT",
+            "status": "Out",
+            "detail": "inactive"
+          },
+          {
+            "name": "Jaylan Ford",
+            "position": "LB",
+            "status": "Out",
+            "detail": "inactive"
+          },
+          {
+            "name": "Martin Emerson Jr.",
+            "position": "CB",
+            "status": "Out",
+            "detail": "Emerson (shin) is inactive for Sunday's game against the Packers."
+          },
+          {
+            "name": "Nathan Shepherd",
+            "position": "DT",
+            "status": "Out",
+            "detail": "inactive"
+          },
+          {
+            "name": "Quincy Riley",
+            "position": "CB",
+            "status": "Out",
+            "detail": "Riley (back) is inactive for Sunday's game against the Packers."
           }
         ],
         "away": [
+          {
+            "name": "Benjamin St-Juste",
+            "position": "CB",
+            "status": "Out",
+            "detail": "inactive"
+          },
+          {
+            "name": "Donovan Jennings",
+            "position": "G",
+            "status": "Out",
+            "detail": "inactive"
+          },
           {
             "name": "Jonathan Ford",
             "position": "DT",
             "status": "Injured Reserve",
             "detail": "Ford (calf) has been downgraded to out for Sunday's game against the Saints."
+          },
+          {
+            "name": "Jordon Riley",
+            "position": "DT",
+            "status": "Out",
+            "detail": "inactive"
+          },
+          {
+            "name": "Kevin Zeitler",
+            "position": "G",
+            "status": "Out",
+            "detail": "Zeitler (back) is inactive for Sunday's game against the Saints, Mike Spofford of the Packers' official site reports."
+          },
+          {
+            "name": "MarShawn Lloyd",
+            "position": "RB",
+            "status": "Out",
+            "detail": "Lloyd (coach's decision) is a inactive for Sunday's game against the Saints, Mike Spofford of the Packers' official site reports."
+          },
+          {
+            "name": "Mekhi Becton",
+            "position": "G",
+            "status": "Out",
+            "detail": "inactive"
           }
         ],
         "qb_watch": [
@@ -1540,36 +1699,36 @@
         ]
       },
       "movement": {
-        "since": "2026-12-05T21:07:23+00:00",
-        "home_prob_change": -0.0007,
-        "notable": false,
-        "spread_change": 0.0,
-        "total_change": 0.0
+        "since": "2026-12-06T08:36:48+00:00",
+        "home_prob_change": -0.2396,
+        "notable": true,
+        "spread_change": 7.5,
+        "total_change": 13.0
       },
       "trend": {
-        "points": 24,
+        "points": 25,
         "opened": 0.91,
         "opened_at": "2026-11-24T10:43+00:00",
-        "now": 0.2842,
-        "since_open": -0.6258,
-        "since_24h": -0.0018,
+        "now": 0.0446,
+        "since_open": -0.8654,
+        "since_24h": -0.2411,
         "notable": true
       },
       "pick": {
         "team": "GB",
         "name": "Green Bay Packers",
-        "win_probability": 0.7158,
-        "confidence": "solid",
+        "win_probability": 0.9554,
+        "confidence": "strong",
         "coin_flip": false,
         "underdog": "NO",
-        "underdog_win_probability": 0.2842,
+        "underdog_win_probability": 0.0446,
         "live_upset_candidate": false,
         "upset_note": null,
-        "public_pick_pct": 0.95,
-        "leverage": -0.2342,
+        "public_pick_pct": 0.0,
+        "leverage": 0.9554,
         "high_leverage_play": false,
-        "underdog_public_pct": 0.05,
-        "underdog_leverage": 0.2342,
+        "underdog_public_pct": 1.0,
+        "underdog_leverage": -0.9554,
         "high_leverage_underdog": false
       }
     },
@@ -1577,7 +1736,7 @@
       "game_id": "401873095",
       "name": "San Francisco 49ers at New York Giants",
       "short_name": "SF @ NYG",
-      "status": "Scheduled",
+      "status": "In Progress",
       "completed": false,
       "neutral_site": false,
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
@@ -1585,8 +1744,8 @@
       "weekday_et": "Sunday",
       "is_monday_night": false,
       "result": {
-        "home_score": 0.0,
-        "away_score": 0.0,
+        "home_score": 23.0,
+        "away_score": 33.0,
         "winner": null,
         "final": false
       },
@@ -1601,30 +1760,22 @@
       "odds": {
         "odds_api_event_id": "a5495c3360b3bb13da76ba23a675c9ef",
         "bookmakers_used": [
-          "draftkings",
-          "fanduel",
-          "lowvig",
-          "betonlineag",
-          "betus",
-          "betrivers",
-          "mybookieag",
-          "betmgm",
           "bovada"
         ],
         "moneyline": {
-          "home": 289,
-          "away": -360,
-          "avg_hold_pct": 4.16
+          "home": 1200,
+          "away": -3300,
+          "avg_hold_pct": 4.75
         },
         "fair_moneyline": {
-          "home": 307,
-          "away": -307
+          "home": 1262,
+          "away": -1262
         },
         "spread": {
-          "home": 7.5,
-          "away": -7.5
+          "home": 9.5,
+          "away": -9.5
         },
-        "total": 47.5
+        "total": 56.5
       },
       "kalshi": {
         "event_ticker": "KXNFLGAME-26DEC06SFNYG",
@@ -1632,23 +1783,23 @@
           {
             "ticker": "KXNFLGAME-26DEC06SFNYG-NYG",
             "team": "NYG",
-            "yes_bid": 0.23,
-            "yes_ask": 0.24,
-            "no_bid": 0.76,
-            "no_ask": 0.77,
-            "yes_prob": 0.235,
-            "method": "bid_ask_midpoint",
+            "yes_bid": 0.0,
+            "yes_ask": 0.01,
+            "no_bid": 0.99,
+            "no_ask": 1.0,
+            "yes_prob": 0.01,
+            "method": "last_price",
             "volume": null
           },
           {
             "ticker": "KXNFLGAME-26DEC06SFNYG-SF",
             "team": "SF",
-            "yes_bid": 0.76,
-            "yes_ask": 0.77,
-            "no_bid": 0.23,
-            "no_ask": 0.24,
-            "yes_prob": 0.765,
-            "method": "bid_ask_midpoint",
+            "yes_bid": 0.99,
+            "yes_ask": 1.0,
+            "no_bid": 0.0,
+            "no_ask": 0.01,
+            "yes_prob": 0.99,
+            "method": "last_price",
             "volume": null
           }
         ]
@@ -1656,17 +1807,17 @@
       "polymarket": null,
       "probabilities": {
         "sportsbook_vig_free": {
-          "home": 0.2457,
-          "away": 0.7543
+          "home": 0.0734,
+          "away": 0.9266
         },
         "kalshi": {
-          "home": 0.235,
-          "away": 0.765
+          "home": 0.01,
+          "away": 0.99
         },
         "polymarket": null,
         "combined": {
-          "home": 0.2404,
-          "away": 0.7596
+          "home": 0.0417,
+          "away": 0.9583
         },
         "weights": {
           "sportsbook": 0.5,
@@ -1675,14 +1826,14 @@
         }
       },
       "public_pct": {
-        "home": 0.05,
-        "away": 0.95
+        "home": 0.0,
+        "away": 1.0
       },
       "weather": {
         "summary": "Overcast",
         "icon": "☁️",
-        "temp_f": 47,
-        "wind_mph": 7,
+        "temp_f": 46,
+        "wind_mph": 5,
         "precip_pct": 1,
         "roof": "open",
         "rough": false
@@ -1696,10 +1847,34 @@
             "detail": "Quarterbacks coach Brian Callahan said Friday that Dart is \"getting better\" in his recovery from MCL surgery on his left knee that he underw"
           },
           {
+            "name": "Abdul Carter",
+            "position": "LB",
+            "status": "Out",
+            "detail": "Carter (neck) is inactive for Sunday's game against the 49ers, Dan Salomone of the Giants' official site reports."
+          },
+          {
             "name": "Cam Skattebo",
             "position": "RB",
             "status": "Out",
-            "detail": "Skattebo (calf) isn't practicing Friday for the third straight day, Jordan Raanan of ESPN.com reports."
+            "detail": "inactive"
+          },
+          {
+            "name": "Colton Hood",
+            "position": "CB",
+            "status": "Out",
+            "detail": "Hood (concussion) has been ruled out for the remainder of Sunday's game against the 49ers, Dan Salomone of the Giants' official site reports"
+          },
+          {
+            "name": "Francis Mauigoa",
+            "position": "OT",
+            "status": "Out",
+            "detail": "Mauigoa (neck) is inactive for Sunday's game against the 49ers, Dan Salomone of the Giants' official site reports."
+          },
+          {
+            "name": "J.C. Davis",
+            "position": "OT",
+            "status": "Out",
+            "detail": "inactive"
           },
           {
             "name": "Korie Black",
@@ -1711,21 +1886,15 @@
             "name": "Tavierre Thomas",
             "position": "S",
             "status": "Out",
-            "detail": "Thomas (hamstring) does not carry an injury designation into Sunday's game against the Giants."
-          },
-          {
-            "name": "Tyrone Tracy Jr.",
-            "position": "RB",
-            "status": "Injured Reserve",
-            "detail": "The Giants didn't activate Tracy (hamstring) from injured reserve Saturday ahead of Sunday's game versus the 49ers."
+            "detail": "inactive"
           }
         ],
         "away": [
           {
-            "name": "Mac Jones",
+            "name": "Kurtis Rourke",
             "position": "QB",
-            "status": "Questionable",
-            "detail": "Brock Purdy won't travel with the 49ers ahead of Sunday's game against the Giants for personal reasons, Matt Barrows of The Athletic reports"
+            "status": "Out",
+            "detail": "inactive"
           },
           {
             "name": "De'Zhaun Stribling",
@@ -1737,7 +1906,25 @@
             "name": "Deebo Samuel Sr.",
             "position": "WR",
             "status": "Out",
-            "detail": "Samuel (shoulder) has been ruled out for Sunday's game against the Giants, Adam Schefter of ESPN reports."
+            "detail": "inactive"
+          },
+          {
+            "name": "Dominick Puni",
+            "position": "G",
+            "status": "Out",
+            "detail": "Puni (knee) is inactive for Sunday's game against the Giants, Brooke Evans reports."
+          },
+          {
+            "name": "Ephesians Prysock",
+            "position": "CB",
+            "status": "Out",
+            "detail": "inactive"
+          },
+          {
+            "name": "Khalid Kareem",
+            "position": "DE",
+            "status": "Out",
+            "detail": "inactive"
           }
         ],
         "qb_watch": [
@@ -1748,42 +1935,42 @@
           },
           {
             "team": "SF",
-            "name": "Mac Jones",
-            "status": "Questionable"
+            "name": "Kurtis Rourke",
+            "status": "Out"
           }
         ]
       },
       "movement": {
-        "since": "2026-12-05T21:07:23+00:00",
-        "home_prob_change": -0.0205,
-        "notable": false,
-        "spread_change": 0.5,
-        "total_change": 1.0
+        "since": "2026-12-06T08:36:48+00:00",
+        "home_prob_change": -0.1987,
+        "notable": true,
+        "spread_change": 2.0,
+        "total_change": 9.0
       },
       "trend": {
-        "points": 25,
+        "points": 26,
         "opened": 0.4257,
         "opened_at": "2026-11-24T10:43+00:00",
-        "now": 0.2404,
-        "since_open": -0.1853,
-        "since_24h": -0.0264,
+        "now": 0.0417,
+        "since_open": -0.384,
+        "since_24h": -0.2385,
         "notable": true
       },
       "pick": {
         "team": "SF",
         "name": "San Francisco 49ers",
-        "win_probability": 0.7596,
+        "win_probability": 0.9583,
         "confidence": "strong",
         "coin_flip": false,
         "underdog": "NYG",
-        "underdog_win_probability": 0.2404,
+        "underdog_win_probability": 0.0417,
         "live_upset_candidate": false,
         "upset_note": null,
-        "public_pick_pct": 0.95,
-        "leverage": -0.1904,
+        "public_pick_pct": 1.0,
+        "leverage": -0.0417,
         "high_leverage_play": false,
-        "underdog_public_pct": 0.05,
-        "underdog_leverage": 0.1904,
+        "underdog_public_pct": 0.0,
+        "underdog_leverage": 0.0417,
         "high_leverage_underdog": false
       }
     },
@@ -1791,18 +1978,18 @@
       "game_id": "401873101",
       "name": "Los Angeles Chargers at Tampa Bay Buccaneers",
       "short_name": "LAC @ TB",
-      "status": "Scheduled",
-      "completed": false,
+      "status": "Final",
+      "completed": true,
       "neutral_site": false,
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "kickoff_et": "2026-12-06T13:00:00-05:00",
       "weekday_et": "Sunday",
       "is_monday_night": false,
       "result": {
-        "home_score": 0.0,
-        "away_score": 0.0,
-        "winner": null,
-        "final": false
+        "home_score": 20.0,
+        "away_score": 12.0,
+        "winner": "TB",
+        "final": true
       },
       "home": {
         "abbr": "TB",
@@ -1814,77 +2001,25 @@
       },
       "odds": {
         "odds_api_event_id": "f8a92363386bd337975650879086cca6",
-        "bookmakers_used": [
-          "draftkings",
-          "betus",
-          "fanduel",
-          "lowvig",
-          "betonlineag",
-          "betrivers",
-          "mybookieag",
-          "betmgm",
-          "bovada"
-        ],
-        "moneyline": {
-          "home": -285,
-          "away": 234,
-          "avg_hold_pct": 4.18
-        },
-        "fair_moneyline": {
-          "home": -249,
-          "away": 249
-        },
+        "bookmakers_used": [],
+        "moneyline": null,
+        "fair_moneyline": null,
         "spread": {
-          "home": -6.0,
-          "away": 6.0
+          "home": -8.5,
+          "away": 8.5
         },
-        "total": 41.5
+        "total": 32.5
       },
-      "kalshi": {
-        "event_ticker": "KXNFLGAME-26DEC06LACTB",
-        "markets": [
-          {
-            "ticker": "KXNFLGAME-26DEC06LACTB-TB",
-            "team": "TB",
-            "yes_bid": 0.71,
-            "yes_ask": 0.72,
-            "no_bid": 0.28,
-            "no_ask": 0.29,
-            "yes_prob": 0.715,
-            "method": "bid_ask_midpoint",
-            "volume": null
-          },
-          {
-            "ticker": "KXNFLGAME-26DEC06LACTB-LAC",
-            "team": "LAC",
-            "yes_bid": 0.28,
-            "yes_ask": 0.29,
-            "no_bid": 0.71,
-            "no_ask": 0.72,
-            "yes_prob": 0.285,
-            "method": "bid_ask_midpoint",
-            "volume": null
-          }
-        ]
-      },
+      "kalshi": null,
       "polymarket": null,
       "probabilities": {
-        "sportsbook_vig_free": {
-          "home": 0.7136,
-          "away": 0.2864
-        },
-        "kalshi": {
-          "home": 0.715,
-          "away": 0.285
-        },
+        "sportsbook_vig_free": null,
+        "kalshi": null,
         "polymarket": null,
-        "combined": {
-          "home": 0.7143,
-          "away": 0.2857
-        },
+        "combined": null,
         "weights": {
-          "sportsbook": 0.5,
-          "kalshi": 0.5,
+          "sportsbook": 0.0,
+          "kalshi": 0.0,
           "polymarket": 0.0
         }
       },
@@ -1892,28 +2027,44 @@
         "home": 0.94,
         "away": 0.06
       },
-      "weather": {
-        "summary": "Partly cloudy",
-        "icon": "⛅",
-        "temp_f": 81,
-        "wind_mph": 8,
-        "precip_pct": 0,
-        "roof": "open",
-        "rough": false
-      },
+      "weather": null,
       "injuries": {
         "home": [
+          {
+            "name": "Easton Stick",
+            "position": "QB",
+            "status": "Out",
+            "detail": "Stick (coach's decision) is inactive but will serve as the emergency third quarterback against the Chargers on Sunday, Scott Smith of the Bu"
+          },
           {
             "name": "Antoine Winfield Jr.",
             "position": "S",
             "status": "Out",
-            "detail": "Winfield (ankle) has been ruled out for Sunday's game against the Chargers."
+            "detail": "inactive"
           },
           {
-            "name": "Benjamin Morrison",
-            "position": "CB",
-            "status": "Injured Reserve",
-            "detail": "The Buccaneers placed Morrison (hamstring) on injured reserve Saturday."
+            "name": "Billy Schrauth",
+            "position": "G",
+            "status": "Out",
+            "detail": "inactive"
+          },
+          {
+            "name": "DeMonte Capehart",
+            "position": "DT",
+            "status": "Out",
+            "detail": "inactive"
+          },
+          {
+            "name": "Elijah Roberts",
+            "position": "DE",
+            "status": "Out",
+            "detail": "inactive"
+          },
+          {
+            "name": "JJ Roberts",
+            "position": "S",
+            "status": "Out",
+            "detail": "inactive"
           },
           {
             "name": "Josh Hayes",
@@ -1930,10 +2081,10 @@
         ],
         "away": [
           {
-            "name": "Justin Herbert",
+            "name": "Jake Browning",
             "position": "QB",
-            "status": "Questionable",
-            "detail": "Herbert (concussion) is expected to start Sunday's game against the Buccaneers, Adam Schefter of ESPN reports."
+            "status": "Out",
+            "detail": "Browning (coach's decision) is inactive but will operate as the Chargers' emergency third quarterback against the Buccaneers on Sunday."
           },
           {
             "name": "Brenen Thompson",
@@ -1942,56 +2093,59 @@
             "detail": "The Chargers placed Thompson (hamstring) on injured reserve Saturday."
           },
           {
+            "name": "Bud Dupree",
+            "position": "LB",
+            "status": "Out",
+            "detail": "Dupree (illness) is listed as inactive for Sunday's matchup against the Buccaneers."
+          },
+          {
             "name": "Daiyan Henley",
             "position": "LB",
             "status": "Out",
-            "detail": "Henley (knee) has been ruled out for Sunday's game against the Bucs, Noah Furtado of The Athletic reports."
+            "detail": "inactive"
           },
           {
             "name": "Derius Davis",
             "position": "WR",
             "status": "Out",
-            "detail": "Davis (concussion) has been ruled out for Sunday's game against the Bucs, Noah Furtado of The Athletic reports."
+            "detail": "inactive"
           },
           {
-            "name": "Isas Waxter",
-            "position": "CB",
-            "status": "Suspension",
-            "detail": "The Chargers placed Waxter (personal) on the reserve/suspended list Monday."
+            "name": "Jaleel McLaughlin",
+            "position": "RB",
+            "status": "Out",
+            "detail": "inactive"
           },
           {
             "name": "Kimani Vidal",
             "position": "RB",
             "status": "Out",
-            "detail": "Vidal (knee) has been ruled out for Sunday's game at Tampa Bay."
+            "detail": "inactive"
           },
           {
             "name": "Logan Taylor",
             "position": "G",
             "status": "Out",
-            "detail": "Taylor (concussion) is out for Sunday's game at Tampa Bay, Noah Furtado of The Athletic reports."
-          },
-          {
-            "name": "Rashawn Slater",
-            "position": "OT",
-            "status": "Injured Reserve",
-            "detail": "Coach Jim Harbaugh said Monday that he does not expect the Chargers to activate anyone off injured reserve for Week 13, but he did not rule "
+            "detail": "inactive"
           }
         ],
         "qb_watch": [
           {
+            "team": "TB",
+            "name": "Easton Stick",
+            "status": "Out"
+          },
+          {
             "team": "LAC",
-            "name": "Justin Herbert",
-            "status": "Questionable"
+            "name": "Jake Browning",
+            "status": "Out"
           }
         ]
       },
       "movement": {
-        "since": "2026-12-05T21:07:23+00:00",
-        "home_prob_change": -0.0021,
-        "notable": false,
-        "spread_change": 0.0,
-        "total_change": 0.0
+        "since": "2026-12-06T08:36:48+00:00",
+        "spread_change": -2.5,
+        "total_change": -9.0
       },
       "trend": {
         "points": 24,
@@ -1999,25 +2153,12 @@
         "opened_at": "2026-11-24T10:43+00:00",
         "now": 0.7143,
         "since_open": -0.019,
-        "since_24h": -0.0057,
+        "since_24h": -0.0077,
         "notable": false
       },
       "pick": {
-        "team": "TB",
-        "name": "Tampa Bay Buccaneers",
-        "win_probability": 0.7143,
-        "confidence": "solid",
-        "coin_flip": false,
-        "underdog": "LAC",
-        "underdog_win_probability": 0.2857,
-        "live_upset_candidate": false,
-        "upset_note": null,
-        "public_pick_pct": 0.94,
-        "leverage": -0.2257,
-        "high_leverage_play": false,
-        "underdog_public_pct": 0.06,
-        "underdog_leverage": 0.2257,
-        "high_leverage_underdog": false
+        "team": null,
+        "note": "No sportsbook or prediction-market data available"
       }
     },
     {
@@ -2061,17 +2202,17 @@
         "moneyline": {
           "home": -2000,
           "away": 1041,
-          "avg_hold_pct": 4.29
+          "avg_hold_pct": 4.03
         },
         "fair_moneyline": {
-          "home": -1045,
-          "away": 1045
+          "home": -1059,
+          "away": 1059
         },
         "spread": {
           "home": -17.0,
           "away": 17.0
         },
-        "total": 36.5
+        "total": 37.0
       },
       "kalshi": {
         "event_ticker": "KXNFLGAME-26DEC06MIADEN",
@@ -2103,8 +2244,8 @@
       "polymarket": null,
       "probabilities": {
         "sportsbook_vig_free": {
-          "home": 0.9127,
-          "away": 0.0873
+          "home": 0.9137,
+          "away": 0.0863
         },
         "kalshi": {
           "home": 0.915,
@@ -2112,8 +2253,8 @@
         },
         "polymarket": null,
         "combined": {
-          "home": 0.9138,
-          "away": 0.0862
+          "home": 0.9144,
+          "away": 0.0856
         },
         "weights": {
           "sportsbook": 0.5,
@@ -2122,20 +2263,26 @@
         }
       },
       "public_pct": {
-        "home": 0.97,
-        "away": 0.03
+        "home": 0.96,
+        "away": 0.04
       },
       "weather": {
         "summary": "Overcast",
         "icon": "☁️",
         "temp_f": 34,
         "wind_mph": 3,
-        "precip_pct": 1,
+        "precip_pct": 0,
         "roof": "open",
         "rough": false
       },
       "injuries": {
         "home": [
+          {
+            "name": "Sam Ehlinger",
+            "position": "QB",
+            "status": "Out",
+            "detail": "Ehlinger (coach's decision) is inactive but will serve as the Broncos' emergency third quarterback against the Dolphins on Sunday."
+          },
           {
             "name": "Caleb Lohner",
             "position": "TE",
@@ -2143,10 +2290,34 @@
             "detail": "Lohner (foot) has been ruled out ahead of Sunday's game against the Dolphins, Aric DiLalla of the Broncos' official site reports."
           },
           {
+            "name": "Dallen Bentley",
+            "position": "TE",
+            "status": "Out",
+            "detail": "inactive"
+          },
+          {
+            "name": "Kage Casey",
+            "position": "OT",
+            "status": "Out",
+            "detail": "inactive"
+          },
+          {
+            "name": "Lil'Jordan Humphrey",
+            "position": "WR",
+            "status": "Out",
+            "detail": "inactive"
+          },
+          {
             "name": "Sai'vion Jones",
             "position": "DE",
             "status": "Injured Reserve",
             "detail": "The Broncos placed Jones (hamstring) on injured reserve Thursday."
+          },
+          {
+            "name": "Taylor Rapp",
+            "position": "S",
+            "status": "Out",
+            "detail": "inactive"
           }
         ],
         "away": [
@@ -2160,34 +2331,51 @@
             "name": "Austin Jackson",
             "position": "OT",
             "status": "Out",
-            "detail": "Jackson (elbow/knee) is out for Sunday's game at Denver, Barry Jackson of the Miami Herald reports."
+            "detail": "inactive"
           },
           {
             "name": "Bradley Pinion",
             "position": "P",
             "status": "Out",
-            "detail": "Pinion (groin) is out for Sunday's game against the Broncos, Barry Jackson of the Miami Herald reports."
+            "detail": "inactive"
+          },
+          {
+            "name": "Christian Haynes",
+            "position": "G",
+            "status": "Out",
+            "detail": "inactive"
           },
           {
             "name": "Jared Wayne",
             "position": "WR",
             "status": "Out",
-            "detail": "Wayne (quadriceps) has been ruled out for Sunday's game against the Broncos, Barry Jackson of the Miami Herald reports."
+            "detail": "inactive"
+          },
+          {
+            "name": "JuJu Brents",
+            "position": "CB",
+            "status": "Out",
+            "detail": "Brents (neck/shoulder) is inactive for Sunday's game against the Broncos."
+          },
+          {
+            "name": "Justin Joly",
+            "position": "TE",
+            "status": "Out",
+            "detail": "inactive"
           },
           {
             "name": "Malik Washington",
             "position": "WR",
             "status": "Injured Reserve",
             "detail": "The Dolphins placed Washington (knee) on injured reserve Tuesday."
-          },
-          {
-            "name": "Ronnie Harrison Jr.",
-            "position": "LB",
-            "status": "Injured Reserve",
-            "detail": "The Dolphins placed Harrison (wrist) on injured reserve Tuesday."
           }
         ],
         "qb_watch": [
+          {
+            "team": "DEN",
+            "name": "Sam Ehlinger",
+            "status": "Out"
+          },
           {
             "team": "MIA",
             "name": "Malik Willis",
@@ -2196,36 +2384,36 @@
         ]
       },
       "movement": {
-        "since": "2026-12-05T21:07:23+00:00",
-        "home_prob_change": 0.0007,
+        "since": "2026-12-06T08:36:48+00:00",
+        "home_prob_change": 0.0006,
         "notable": false,
         "spread_change": 0.0,
-        "total_change": 0.0
+        "total_change": 0.5
       },
       "trend": {
-        "points": 23,
+        "points": 24,
         "opened": 0.8,
         "opened_at": "2026-11-24T10:43+00:00",
-        "now": 0.9138,
-        "since_open": 0.1138,
-        "since_24h": 0.0009,
+        "now": 0.9144,
+        "since_open": 0.1144,
+        "since_24h": 0.0012,
         "notable": true
       },
       "pick": {
         "team": "DEN",
         "name": "Denver Broncos",
-        "win_probability": 0.9138,
+        "win_probability": 0.9144,
         "confidence": "strong",
         "coin_flip": false,
         "underdog": "MIA",
-        "underdog_win_probability": 0.0862,
+        "underdog_win_probability": 0.0856,
         "live_upset_candidate": false,
         "upset_note": null,
-        "public_pick_pct": 0.97,
-        "leverage": -0.0562,
+        "public_pick_pct": 0.96,
+        "leverage": -0.0456,
         "high_leverage_play": false,
-        "underdog_public_pct": 0.03,
-        "underdog_leverage": 0.0562,
+        "underdog_public_pct": 0.04,
+        "underdog_leverage": 0.0456,
         "high_leverage_underdog": false
       }
     },
@@ -2268,19 +2456,19 @@
           "bovada"
         ],
         "moneyline": {
-          "home": 172,
-          "away": -205,
-          "avg_hold_pct": 4.14
+          "home": 180,
+          "away": -215,
+          "avg_hold_pct": 4.12
         },
         "fair_moneyline": {
-          "home": 184,
-          "away": -184
+          "home": 191,
+          "away": -191
         },
         "spread": {
           "home": 4.0,
           "away": -4.0
         },
-        "total": 38.0
+        "total": 38.5
       },
       "kalshi": {
         "event_ticker": "KXNFLGAME-26DEC06PHIARI",
@@ -2288,11 +2476,11 @@
           {
             "ticker": "KXNFLGAME-26DEC06PHIARI-ARI",
             "team": "ARI",
-            "yes_bid": 0.35,
-            "yes_ask": 0.36,
-            "no_bid": 0.64,
-            "no_ask": 0.65,
-            "yes_prob": 0.355,
+            "yes_bid": 0.34,
+            "yes_ask": 0.35,
+            "no_bid": 0.65,
+            "no_ask": 0.66,
+            "yes_prob": 0.345,
             "method": "bid_ask_midpoint",
             "volume": null
           },
@@ -2312,17 +2500,17 @@
       "polymarket": null,
       "probabilities": {
         "sportsbook_vig_free": {
-          "home": 0.3516,
-          "away": 0.6484
+          "home": 0.3435,
+          "away": 0.6565
         },
         "kalshi": {
-          "home": 0.3515,
-          "away": 0.6485
+          "home": 0.345,
+          "away": 0.655
         },
         "polymarket": null,
         "combined": {
-          "home": 0.3516,
-          "away": 0.6484
+          "home": 0.3442,
+          "away": 0.6558
         },
         "weights": {
           "sportsbook": 0.5,
@@ -2338,7 +2526,7 @@
         "summary": "Clear",
         "icon": "☀️",
         "temp_f": 63,
-        "wind_mph": 4,
+        "wind_mph": 3,
         "precip_pct": 0,
         "roof": "retractable",
         "rough": true
@@ -2349,28 +2537,58 @@
             "name": "Carson Beck",
             "position": "QB",
             "status": "Out",
-            "detail": "Beck (back) is ruled out for Sunday's game against Philadelphia, but he'll do some throwing Friday and is expected back after a Week 14 bye,"
+            "detail": "inactive"
+          },
+          {
+            "name": "Joey Aguilar",
+            "position": "QB",
+            "status": "Out",
+            "detail": "Aguilar (coach's decision) is inactive but will serve as the emergency third quarterback against the Eagles on Sunday, Darren Urban of the C"
           },
           {
             "name": "Bam Knight",
             "position": "RB",
             "status": "Out",
-            "detail": "Knight (back) has been ruled out for Sunday's game against Philadelphia, leaving Tyler Allgeier, Evan Hull and Jerome Ford as Arizona's heal"
+            "detail": "inactive"
           },
           {
             "name": "Cody Simon",
             "position": "LB",
             "status": "Out",
-            "detail": "Simon (shoulder) has been ruled out ahead of Sunday's game against the Eagles, Dani Sureck of the Cardinals' official site reports."
+            "detail": "inactive"
+          },
+          {
+            "name": "Eku Leota",
+            "position": "LB",
+            "status": "Out",
+            "detail": "Leota (ribs) is inactive for Sunday's game against the Eagles, Darren Urban of the Cardinals' official site reports."
           },
           {
             "name": "Jeremiyah Love",
             "position": "RB",
             "status": "Injured Reserve",
             "detail": "Head coach Mike LaFleur said Friday that Love \"looked good\" in his return to practice this week, Josh Weinfuss of ESPN.com reports."
+          },
+          {
+            "name": "Jon Gaines II",
+            "position": "G",
+            "status": "Out",
+            "detail": "Gaines (ankle) is inactive for Sunday's game against the Eagles, Darren Urban of the Cardinals' official site reports."
+          },
+          {
+            "name": "Max Melton",
+            "position": "CB",
+            "status": "Out",
+            "detail": "Melton (foot) is inactive for Sunday's game against the Eagles, Darren Urban of the Cardinals' official site reports."
           }
         ],
         "away": [
+          {
+            "name": "Cole Payton",
+            "position": "QB",
+            "status": "Out",
+            "detail": "Payton (coach's decision) is inactive but will serve as the Eagles' emergency third quarterback against the Cardinals on Sunday."
+          },
           {
             "name": "Jalen Hurts",
             "position": "QB",
@@ -2378,22 +2596,34 @@
             "detail": "The NFL and NFLPA have launched an independent review of how the Eagles handled Hurts' blood clot diagnosis, Brooks Kubena, Jonathan Jones a"
           },
           {
+            "name": "A.J. Epenesa",
+            "position": "DE",
+            "status": "Out",
+            "detail": "inactive"
+          },
+          {
+            "name": "Ajani Cornelius",
+            "position": "OT",
+            "status": "Out",
+            "detail": "inactive"
+          },
+          {
             "name": "Dallas Goedert",
             "position": "TE",
             "status": "Out",
-            "detail": "Goedert (shoulder) has been ruled out for Sunday's contest in Arizona."
+            "detail": "inactive"
           },
           {
             "name": "Jonathan Jones",
             "position": "CB",
             "status": "Out",
-            "detail": "Jones (ankle) is out for Sunday's game against the Cardinals."
+            "detail": "inactive"
           },
           {
             "name": "Marcus Epps",
             "position": "S",
             "status": "Out",
-            "detail": "Epps (foot) has been ruled out for Sunday's game against the Cardinals."
+            "detail": "inactive"
           },
           {
             "name": "Tank Bigsby",
@@ -2409,6 +2639,16 @@
             "status": "Out"
           },
           {
+            "team": "ARI",
+            "name": "Joey Aguilar",
+            "status": "Out"
+          },
+          {
+            "team": "PHI",
+            "name": "Cole Payton",
+            "status": "Out"
+          },
+          {
             "team": "PHI",
             "name": "Jalen Hurts",
             "status": "Injured Reserve"
@@ -2416,37 +2656,37 @@
         ]
       },
       "movement": {
-        "since": "2026-12-05T21:07:23+00:00",
-        "home_prob_change": -0.0024,
+        "since": "2026-12-06T08:36:48+00:00",
+        "home_prob_change": -0.0074,
         "notable": false,
         "spread_change": 0.0,
-        "total_change": 0.0
+        "total_change": 0.5
       },
       "trend": {
-        "points": 25,
+        "points": 26,
         "opened": 0.23,
         "opened_at": "2026-11-24T10:43+00:00",
-        "now": 0.3516,
-        "since_open": 0.1216,
-        "since_24h": 0.0132,
+        "now": 0.3442,
+        "since_open": 0.1142,
+        "since_24h": -0.0086,
         "notable": true
       },
       "pick": {
         "team": "PHI",
         "name": "Philadelphia Eagles",
-        "win_probability": 0.6484,
+        "win_probability": 0.6558,
         "confidence": "solid",
         "coin_flip": false,
         "underdog": "ARI",
-        "underdog_win_probability": 0.3516,
+        "underdog_win_probability": 0.3442,
         "live_upset_candidate": false,
         "upset_note": null,
         "public_pick_pct": 0.92,
-        "leverage": -0.2716,
+        "leverage": -0.2642,
         "high_leverage_play": false,
         "underdog_public_pct": 0.08,
-        "underdog_leverage": 0.2716,
-        "high_leverage_underdog": true
+        "underdog_leverage": 0.2642,
+        "high_leverage_underdog": false
       }
     },
     {
@@ -2488,17 +2728,17 @@
           "bovada"
         ],
         "moneyline": {
-          "home": -325,
-          "away": 260,
-          "avg_hold_pct": 4.23
+          "home": -300,
+          "away": 250,
+          "avg_hold_pct": 4.02
         },
         "fair_moneyline": {
-          "home": -278,
-          "away": 278
+          "home": -261,
+          "away": 261
         },
         "spread": {
-          "home": -7.0,
-          "away": 7.0
+          "home": -6.5,
+          "away": 6.5
         },
         "total": 44.5
       },
@@ -2508,22 +2748,22 @@
           {
             "ticker": "KXNFLGAME-26DEC06CARMIN-MIN",
             "team": "MIN",
-            "yes_bid": 0.73,
-            "yes_ask": 0.74,
-            "no_bid": 0.26,
-            "no_ask": 0.27,
-            "yes_prob": 0.735,
+            "yes_bid": 0.72,
+            "yes_ask": 0.73,
+            "no_bid": 0.27,
+            "no_ask": 0.28,
+            "yes_prob": 0.725,
             "method": "bid_ask_midpoint",
             "volume": null
           },
           {
             "ticker": "KXNFLGAME-26DEC06CARMIN-CAR",
             "team": "CAR",
-            "yes_bid": 0.26,
-            "yes_ask": 0.27,
-            "no_bid": 0.73,
-            "no_ask": 0.74,
-            "yes_prob": 0.265,
+            "yes_bid": 0.27,
+            "yes_ask": 0.28,
+            "no_bid": 0.72,
+            "no_ask": 0.73,
+            "yes_prob": 0.275,
             "method": "bid_ask_midpoint",
             "volume": null
           }
@@ -2532,17 +2772,17 @@
       "polymarket": null,
       "probabilities": {
         "sportsbook_vig_free": {
-          "home": 0.7354,
-          "away": 0.2646
+          "home": 0.7228,
+          "away": 0.2772
         },
         "kalshi": {
-          "home": 0.735,
-          "away": 0.265
+          "home": 0.725,
+          "away": 0.275
         },
         "polymarket": null,
         "combined": {
-          "home": 0.7352,
-          "away": 0.2648
+          "home": 0.7239,
+          "away": 0.2761
         },
         "weights": {
           "sportsbook": 0.5,
@@ -2551,8 +2791,8 @@
         }
       },
       "public_pct": {
-        "home": 0.94,
-        "away": 0.06
+        "home": 0.93,
+        "away": 0.07
       },
       "weather": {
         "roof": "dome",
@@ -2561,24 +2801,78 @@
       "injuries": {
         "home": [
           {
+            "name": "Carson Wentz",
+            "position": "QB",
+            "status": "Out",
+            "detail": "Wentz (coach's decision) is inactive but will serve as the emergency third quarterback Sunday against the Panthers, Craig Peters of the Viki"
+          },
+          {
+            "name": "Max Brosmer",
+            "position": "QB",
+            "status": "Out",
+            "detail": "inactive"
+          },
+          {
             "name": "Blake Cashman",
             "position": "LB",
             "status": "Out",
-            "detail": "Cashman (back) has been ruled out ahead of Sunday's game against the Panthers, Craig Peters of the Vikings' official site reports."
+            "detail": "inactive"
+          },
+          {
+            "name": "Henry Byrd",
+            "position": "G",
+            "status": "Out",
+            "detail": "inactive"
           },
           {
             "name": "Isaiah Rodgers",
             "position": "CB",
             "status": "Out",
-            "detail": "Rodgers (thigh) has been ruled out ahead of Sunday's game against the Panthers, Craig Peters of the Vikings' official site reports."
+            "detail": "inactive"
+          },
+          {
+            "name": "Myles Price",
+            "position": "WR",
+            "status": "Out",
+            "detail": "Price (groin) is inactive for Sunday's game against the Panthers, Craig Peters of the Vikings' official site reports."
           }
         ],
         "away": [
+          {
+            "name": "Haynes King",
+            "position": "QB",
+            "status": "Out",
+            "detail": "King (coach's decision) is inactive but will be the emergency third quarterback against the Vikings on Sunday, Darin Gantt of the Panthers' "
+          },
+          {
+            "name": "Aaron Hall",
+            "position": "DT",
+            "status": "Out",
+            "detail": "inactive"
+          },
+          {
+            "name": "Ja'Tavion Sanders",
+            "position": "TE",
+            "status": "Out",
+            "detail": "Sanders (coach's decision) is inactive for Sunday's game against the Vikings, Darin Gantt of the Panthers' official site reports."
+          },
           {
             "name": "Jaycee Horn",
             "position": "CB",
             "status": "Injured Reserve",
             "detail": "Panthers head coach Dave Canales said Tuesday that he is hopeful that Horn (quadriceps) can return to practice soon, Alex Zietlow of The Cha"
+          },
+          {
+            "name": "Sam Hecht",
+            "position": "C",
+            "status": "Out",
+            "detail": "inactive"
+          },
+          {
+            "name": "TeRah Edwards",
+            "position": "DT",
+            "status": "Out",
+            "detail": "inactive"
           },
           {
             "name": "Xavier Legette",
@@ -2587,39 +2881,55 @@
             "detail": "The Panthers placed Legette on injured reserve Wednesday due to a knee issue, Darin Gantt of the team's official site reports."
           }
         ],
-        "qb_watch": null
+        "qb_watch": [
+          {
+            "team": "MIN",
+            "name": "Carson Wentz",
+            "status": "Out"
+          },
+          {
+            "team": "MIN",
+            "name": "Max Brosmer",
+            "status": "Out"
+          },
+          {
+            "team": "CAR",
+            "name": "Haynes King",
+            "status": "Out"
+          }
+        ]
       },
       "movement": {
-        "since": "2026-12-05T21:07:23+00:00",
-        "home_prob_change": 0.0016,
+        "since": "2026-12-06T08:36:48+00:00",
+        "home_prob_change": -0.0113,
         "notable": false,
-        "spread_change": 0.0,
+        "spread_change": 0.5,
         "total_change": 0.0
       },
       "trend": {
-        "points": 24,
+        "points": 25,
         "opened": 0.09,
         "opened_at": "2026-11-24T10:43+00:00",
-        "now": 0.7352,
-        "since_open": 0.6452,
-        "since_24h": 0.0011,
+        "now": 0.7239,
+        "since_open": 0.6339,
+        "since_24h": -0.0108,
         "notable": true
       },
       "pick": {
         "team": "MIN",
         "name": "Minnesota Vikings",
-        "win_probability": 0.7352,
+        "win_probability": 0.7239,
         "confidence": "solid",
         "coin_flip": false,
         "underdog": "CAR",
-        "underdog_win_probability": 0.2648,
+        "underdog_win_probability": 0.2761,
         "live_upset_candidate": false,
         "upset_note": null,
-        "public_pick_pct": 0.94,
-        "leverage": -0.2048,
+        "public_pick_pct": 0.93,
+        "leverage": -0.2061,
         "high_leverage_play": false,
-        "underdog_public_pct": 0.06,
-        "underdog_leverage": 0.2048,
+        "underdog_public_pct": 0.07,
+        "underdog_leverage": 0.2061,
         "high_leverage_underdog": false
       }
     },
@@ -2662,19 +2972,19 @@
           "bovada"
         ],
         "moneyline": {
-          "home": 360,
-          "away": -470,
-          "avg_hold_pct": 4.21
+          "home": 330,
+          "away": -415,
+          "avg_hold_pct": 4.12
         },
         "fair_moneyline": {
-          "home": 373,
-          "away": -373
+          "home": 352,
+          "away": -352
         },
         "spread": {
           "home": 8.5,
           "away": -8.5
         },
-        "total": 44.0
+        "total": 44.5
       },
       "kalshi": {
         "event_ticker": "KXNFLGAME-26DEC06BUFNE",
@@ -2706,8 +3016,8 @@
       "polymarket": null,
       "probabilities": {
         "sportsbook_vig_free": {
-          "home": 0.2112,
-          "away": 0.7888
+          "home": 0.2212,
+          "away": 0.7788
         },
         "kalshi": {
           "home": 0.205,
@@ -2715,8 +3025,8 @@
         },
         "polymarket": null,
         "combined": {
-          "home": 0.2081,
-          "away": 0.7919
+          "home": 0.2131,
+          "away": 0.7869
         },
         "weights": {
           "sportsbook": 0.5,
@@ -2732,7 +3042,7 @@
         "summary": "Overcast",
         "icon": "☁️",
         "temp_f": 39,
-        "wind_mph": 6,
+        "wind_mph": 5,
         "precip_pct": 0,
         "roof": "open",
         "rough": false
@@ -2743,7 +3053,7 @@
             "name": "Drake Maye",
             "position": "QB",
             "status": "Out",
-            "detail": "out"
+            "detail": "inactive"
           },
           {
             "name": "A.J. Brown",
@@ -2755,13 +3065,31 @@
             "name": "Carlton Davis III",
             "position": "CB",
             "status": "Out",
-            "detail": "Davis (knee) has been ruled out for Sunday's game against the Bills, Evan Lazar of the Patriots' official site reports."
+            "detail": "inactive"
           },
           {
             "name": "Christian Barmore",
             "position": "DT",
             "status": "Out",
-            "detail": "Barmore (knee) has been ruled out for Sunday's game against the Bills, Evan Lazar of the Patriots' official site reports."
+            "detail": "inactive"
+          },
+          {
+            "name": "Dametrious Crownover",
+            "position": "OT",
+            "status": "Out",
+            "detail": "inactive"
+          },
+          {
+            "name": "Karon Prunty",
+            "position": "CB",
+            "status": "Out",
+            "detail": "inactive"
+          },
+          {
+            "name": "Marcus Bryant",
+            "position": "OT",
+            "status": "Out",
+            "detail": "inactive"
           },
           {
             "name": "TreVeyon Henderson",
@@ -2772,10 +3100,40 @@
         ],
         "away": [
           {
+            "name": "Jalon Kilgore",
+            "position": "S",
+            "status": "Out",
+            "detail": "inactive"
+          },
+          {
             "name": "Joshua Palmer",
             "position": "WR",
             "status": "Injured Reserve",
             "detail": "Bills coach Joe Brady said Wednesday that Palmer (hamstring) will not practice this week and remains on injured reserve, Chris Brown of the "
+          },
+          {
+            "name": "Jude Bowry",
+            "position": "OT",
+            "status": "Out",
+            "detail": "inactive"
+          },
+          {
+            "name": "Keon Coleman",
+            "position": "WR",
+            "status": "Out",
+            "detail": "Coleman is inactive for Sunday's game against the Patriots in a coach's decision."
+          },
+          {
+            "name": "Mike Danna",
+            "position": "DE",
+            "status": "Out",
+            "detail": "inactive"
+          },
+          {
+            "name": "T.J. Sanders",
+            "position": "DT",
+            "status": "Out",
+            "detail": "Sanders (shoulder) is inactive for Sunday's game against the Patriots."
           }
         ],
         "qb_watch": [
@@ -2787,36 +3145,36 @@
         ]
       },
       "movement": {
-        "since": "2026-12-05T21:07:23+00:00",
-        "home_prob_change": 0.0038,
+        "since": "2026-12-06T08:36:48+00:00",
+        "home_prob_change": 0.005,
         "notable": false,
-        "spread_change": -0.5,
-        "total_change": 0.0
+        "spread_change": 0.0,
+        "total_change": 0.5
       },
       "trend": {
-        "points": 21,
+        "points": 22,
         "opened": 0.5096,
         "opened_at": "2026-11-24T10:43+00:00",
-        "now": 0.2081,
-        "since_open": -0.3015,
-        "since_24h": 0.0091,
+        "now": 0.2131,
+        "since_open": -0.2965,
+        "since_24h": 0.0096,
         "notable": true
       },
       "pick": {
         "team": "BUF",
         "name": "Buffalo Bills",
-        "win_probability": 0.7919,
+        "win_probability": 0.7869,
         "confidence": "strong",
         "coin_flip": false,
         "underdog": "NE",
-        "underdog_win_probability": 0.2081,
+        "underdog_win_probability": 0.2131,
         "live_upset_candidate": false,
         "upset_note": null,
         "public_pick_pct": 0.96,
-        "leverage": -0.1681,
+        "leverage": -0.1731,
         "high_leverage_play": false,
         "underdog_public_pct": 0.04,
-        "underdog_leverage": 0.1681,
+        "underdog_leverage": 0.1731,
         "high_leverage_underdog": false
       }
     },
@@ -2859,17 +3217,17 @@
           "bovada"
         ],
         "moneyline": {
-          "home": 115,
-          "away": -136,
-          "avg_hold_pct": 4.12
+          "home": 111,
+          "away": -131,
+          "avg_hold_pct": 4.09
         },
         "fair_moneyline": {
-          "home": 123,
-          "away": -123
+          "home": 120,
+          "away": -120
         },
         "spread": {
-          "home": 2.5,
-          "away": -2.5
+          "home": 2.0,
+          "away": -2.0
         },
         "total": 36.5
       },
@@ -2903,8 +3261,8 @@
       "polymarket": null,
       "probabilities": {
         "sportsbook_vig_free": {
-          "home": 0.4476,
-          "away": 0.5524
+          "home": 0.4547,
+          "away": 0.5453
         },
         "kalshi": {
           "home": 0.455,
@@ -2912,8 +3270,8 @@
         },
         "polymarket": null,
         "combined": {
-          "home": 0.4513,
-          "away": 0.5487
+          "home": 0.4548,
+          "away": 0.5452
         },
         "weights": {
           "sportsbook": 0.5,
@@ -2922,15 +3280,15 @@
         }
       },
       "public_pct": {
-        "home": 0.3,
-        "away": 0.7
+        "home": 0.29,
+        "away": 0.71
       },
       "weather": {
-        "summary": "Light rain",
-        "icon": "🌦️",
-        "temp_f": 55,
+        "summary": "Rain",
+        "icon": "🌧️",
+        "temp_f": 57,
         "wind_mph": 14,
-        "precip_pct": 78,
+        "precip_pct": 93,
         "roof": "open",
         "rough": false
       },
@@ -3002,37 +3360,44 @@
         "qb_watch": null
       },
       "movement": {
-        "since": "2026-12-05T21:07:23+00:00",
-        "home_prob_change": -0.0043,
+        "since": "2026-12-06T08:36:48+00:00",
+        "home_prob_change": 0.0035,
         "notable": false,
-        "spread_change": 0.5,
+        "spread_change": -0.5,
         "total_change": 0.0
       },
       "trend": {
-        "points": 22,
+        "points": 23,
         "opened": 0.09,
         "opened_at": "2026-11-24T10:43+00:00",
-        "now": 0.4513,
-        "since_open": 0.3613,
-        "since_24h": -0.002,
+        "now": 0.4548,
+        "since_open": 0.3648,
+        "since_24h": 0.0012,
         "notable": true
       },
       "pick": {
-        "team": "HOU",
-        "name": "Houston Texans",
-        "win_probability": 0.5487,
-        "confidence": "toss-up",
+        "team": "PIT",
+        "name": "Pittsburgh Steelers",
+        "win_probability": 0.4548,
+        "confidence": "upset",
         "coin_flip": false,
-        "underdog": "PIT",
-        "underdog_win_probability": 0.4513,
-        "live_upset_candidate": true,
-        "upset_note": "Pittsburgh Steelers at 45.1% is inside the 42%-49% upset band",
-        "public_pick_pct": 0.7,
-        "leverage": -0.1513,
-        "high_leverage_play": false,
-        "underdog_public_pct": 0.3,
-        "underdog_leverage": 0.1513,
-        "high_leverage_underdog": true
+        "underdog": "HOU",
+        "underdog_win_probability": 0.5452,
+        "live_upset_candidate": false,
+        "upset_note": null,
+        "public_pick_pct": 0.29,
+        "leverage": 0.1648,
+        "high_leverage_play": true,
+        "underdog_public_pct": 0.71,
+        "underdog_leverage": -0.1648,
+        "high_leverage_underdog": false,
+        "optimizer_flip": true,
+        "optimizer": {
+          "rank": 1,
+          "chalk_team": "HOU",
+          "chalk_win_probability": 0.5452,
+          "expected_wins_cost": 0.0904
+        }
       }
     },
     {
@@ -3075,12 +3440,12 @@
         ],
         "moneyline": {
           "home": -325,
-          "away": 265,
-          "avg_hold_pct": 4.15
+          "away": 263,
+          "avg_hold_pct": 4.24
         },
         "fair_moneyline": {
-          "home": -279,
-          "away": 279
+          "home": -276,
+          "away": 276
         },
         "spread": {
           "home": -7.0,
@@ -3105,11 +3470,11 @@
           {
             "ticker": "KXNFLGAME-26DEC07DALSEA-DAL",
             "team": "DAL",
-            "yes_bid": 0.27,
-            "yes_ask": 0.28,
-            "no_bid": 0.72,
-            "no_ask": 0.73,
-            "yes_prob": 0.275,
+            "yes_bid": 0.26,
+            "yes_ask": 0.27,
+            "no_bid": 0.73,
+            "no_ask": 0.74,
+            "yes_prob": 0.265,
             "method": "bid_ask_midpoint",
             "volume": null
           }
@@ -3118,17 +3483,17 @@
       "polymarket": null,
       "probabilities": {
         "sportsbook_vig_free": {
-          "home": 0.7359,
-          "away": 0.2641
+          "home": 0.7344,
+          "away": 0.2656
         },
         "kalshi": {
-          "home": 0.7277,
-          "away": 0.2723
+          "home": 0.735,
+          "away": 0.265
         },
         "polymarket": null,
         "combined": {
-          "home": 0.7318,
-          "away": 0.2682
+          "home": 0.7347,
+          "away": 0.2653
         },
         "weights": {
           "sportsbook": 0.5,
@@ -3143,9 +3508,9 @@
       "weather": {
         "summary": "Overcast",
         "icon": "☁️",
-        "temp_f": 46,
-        "wind_mph": 9,
-        "precip_pct": 30,
+        "temp_f": 48,
+        "wind_mph": 11,
+        "precip_pct": 19,
         "roof": "open",
         "rough": false
       },
@@ -3179,7 +3544,7 @@
             "name": "Jadarian Price",
             "position": "RB",
             "status": "Out",
-            "detail": "Price tore the ACL in his knee during Thursday's practice and is out for the rest of the season, Tom Pelissero of Netflix reports."
+            "detail": "Price sustained a torn ACL in his knee during Thursday's practice and will require season-ending surgery, Tom Pelissero of Netflix reports."
           },
           {
             "name": "Jarran Reed",
@@ -3241,36 +3606,36 @@
         ]
       },
       "movement": {
-        "since": "2026-12-05T21:07:23+00:00",
-        "home_prob_change": 0.0018,
+        "since": "2026-12-06T08:36:48+00:00",
+        "home_prob_change": 0.0029,
         "notable": false,
         "spread_change": 0.0,
         "total_change": 0.0
       },
       "trend": {
-        "points": 25,
+        "points": 26,
         "opened": 0.5865,
         "opened_at": "2026-11-24T10:43+00:00",
-        "now": 0.7318,
-        "since_open": 0.1453,
-        "since_24h": 0.0128,
+        "now": 0.7347,
+        "since_open": 0.1482,
+        "since_24h": 0.0123,
         "notable": true
       },
       "pick": {
         "team": "SEA",
         "name": "Seattle Seahawks",
-        "win_probability": 0.7318,
+        "win_probability": 0.7347,
         "confidence": "solid",
         "coin_flip": false,
         "underdog": "DAL",
-        "underdog_win_probability": 0.2682,
+        "underdog_win_probability": 0.2653,
         "live_upset_candidate": false,
         "upset_note": null,
         "public_pick_pct": 0.86,
-        "leverage": -0.1282,
+        "leverage": -0.1253,
         "high_leverage_play": false,
         "underdog_public_pct": 0.14,
-        "underdog_leverage": 0.1282,
+        "underdog_leverage": 0.1253,
         "high_leverage_underdog": false
       }
     }

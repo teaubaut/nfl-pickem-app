@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T04:06:40+00:00",
+  "generated_at": "2026-12-14T15:20:38+00:00",
   "season": 2026,
   "season_type": 2,
   "week": 14,
@@ -57,19 +57,19 @@
       45
     ]
   },
-  "previous_run": "2026-12-13T14:12:41+00:00",
+  "previous_run": "2026-12-14T04:06:40+00:00",
   "history_file": "history.json",
   "sources": {
     "odds_api": {
       "ok": true,
-      "events": 16,
-      "requests_remaining": "419",
-      "requests_used": "81"
+      "events": 17,
+      "requests_remaining": "416",
+      "requests_used": "84"
     },
     "kalshi": {
       "ok": true,
-      "markets": 36,
-      "events": 18
+      "markets": 34,
+      "events": 17
     },
     "polymarket": {
       "ok": false,
@@ -85,7 +85,7 @@
     },
     "weather": {
       "ok": true,
-      "games": 2
+      "games": 1
     },
     "action_network": {
       "ok": true,
@@ -280,14 +280,14 @@
       {
         "game_id": "401873122",
         "matchup": "BUF @ GB",
-        "pick": "GB",
-        "win_probability": 0.7917,
-        "confidence": "strong",
+        "pick": null,
+        "win_probability": null,
+        "confidence": null,
         "live_upset_candidate": false,
         "qb_watch": false,
-        "moved": true,
+        "moved": false,
         "optimizer_flip": false,
-        "public_pick_pct": 0.0,
+        "public_pick_pct": null,
         "high_leverage_play": false,
         "high_leverage_underdog": false
       },
@@ -295,13 +295,13 @@
         "game_id": "401873123",
         "matchup": "PIT @ JAX",
         "pick": "JAX",
-        "win_probability": 0.7196,
+        "win_probability": 0.7059,
         "confidence": "solid",
         "live_upset_candidate": false,
         "qb_watch": false,
         "moved": false,
         "optimizer_flip": false,
-        "public_pick_pct": 0.88,
+        "public_pick_pct": 0.87,
         "high_leverage_play": false,
         "high_leverage_underdog": false
       }
@@ -329,11 +329,11 @@
       "underdog": "PIT",
       "line_favorite": "JAX",
       "optimizer_flip": false,
-      "spread": 6.5,
+      "spread": 6.0,
       "total": 37.5,
       "raw": {
-        "favorite": 22.0,
-        "underdog": 15.5
+        "favorite": 21.75,
+        "underdog": 15.75
       },
       "key_snapped": {
         "favorite": 21,
@@ -410,13 +410,19 @@
             "name": "Drake Maye",
             "position": "QB",
             "status": "Out",
-            "detail": "inactive"
+            "detail": "Head coach Mike Vrabel confirmed that Maye (fibula) will remain out for the Patriots' Week 15 game against the Chiefs next Monday and said t"
           },
           {
             "name": "Tommy DeVito",
             "position": "QB",
             "status": "Questionable",
-            "detail": "DeVito sustained a painful rib injury in Thursday's 10-9 loss to the Vikings that has put his availability for a Week 15 matchup with the Ch"
+            "detail": "Patriots head coach Mike Vrabel expressed optimism Monday about DeVito's (ribs) chances of playing Week 15 at Kansas City, Doug Kyed of the "
+          },
+          {
+            "name": "Caleb Lomu",
+            "position": "OT",
+            "status": "Doubtful",
+            "detail": "doubtful"
           },
           {
             "name": "Channing Canada",
@@ -619,7 +625,7 @@
             "name": "Patrick Mahomes",
             "position": "QB",
             "status": "Questionable",
-            "detail": "Mahomes doesn't expect the hamstring injury that flared up in the fourth quarter of Sunday's 30-20 loss at Cincinnati to be a problem moving"
+            "detail": "Mahomes, who tweaked his hamstring during Sunday's 30-20 loss to the Bengals, vowed that he'll ready to go by next Monday's game against the"
           },
           {
             "name": "Bryson Eason",
@@ -678,7 +684,7 @@
         "opened_at": "2026-12-01T17:05+00:00",
         "now": 0.4379,
         "since_open": -0.1364,
-        "since_24h": 0.01,
+        "since_24h": 0.0036,
         "notable": true
       },
       "pick": {
@@ -850,7 +856,7 @@
         "opened_at": "2026-12-01T17:05+00:00",
         "now": 0.6121,
         "since_open": 0.0969,
-        "since_24h": 0.0006,
+        "since_24h": -0.0011,
         "notable": true
       },
       "pick": {
@@ -1015,7 +1021,7 @@
         "opened_at": "2026-12-01T17:05+00:00",
         "now": 0.8076,
         "since_open": 0.0239,
-        "since_24h": -0.0036,
+        "since_24h": -0.0021,
         "notable": false
       },
       "pick": {
@@ -1104,12 +1110,6 @@
             "position": "RB",
             "status": "Out",
             "detail": "Gordon (ankle) is inactive for Sunday's game against the Bears."
-          },
-          {
-            "name": "Trey Moore",
-            "position": "LB",
-            "status": "Injured Reserve",
-            "detail": "The Dolphins designated Moore (ankle) to return from injured reserve Wednesday, per the NFL's transaction log."
           }
         ],
         "away": [
@@ -1130,6 +1130,12 @@
             "position": "RB",
             "status": "Out",
             "detail": "Swift (knee) is inactive for Sunday's game against the Dolphins."
+          },
+          {
+            "name": "Devin Bush",
+            "position": "LB",
+            "status": "Doubtful",
+            "detail": "Bush (knee) is on crutches with a wrapped knee following the Bears' 29-23 win over the Dolphins on Sunday, Adam Jahns of AllCHGO.com reports"
           },
           {
             "name": "Hayden Large",
@@ -1176,7 +1182,7 @@
         "opened_at": "2026-12-01T17:05+00:00",
         "now": 0.0788,
         "since_open": -0.0362,
-        "since_24h": -0.0044,
+        "since_24h": -0.0028,
         "notable": true
       },
       "pick": {
@@ -1326,7 +1332,7 @@
         "opened_at": "2026-12-01T17:05+00:00",
         "now": 0.398,
         "since_open": 0.0518,
-        "since_24h": -0.0108,
+        "since_24h": -0.0088,
         "notable": true
       },
       "pick": {
@@ -1482,7 +1488,7 @@
         "opened_at": "2026-12-01T17:05+00:00",
         "now": 0.5868,
         "since_open": -0.0014,
-        "since_24h": -0.002,
+        "since_24h": -0.0002,
         "notable": false
       },
       "pick": {
@@ -1650,7 +1656,7 @@
         "opened_at": "2026-12-01T17:05+00:00",
         "now": 0.3978,
         "since_open": 0.0028,
-        "since_24h": -0.0001,
+        "since_24h": -0.0022,
         "notable": false
       },
       "pick": {
@@ -1817,7 +1823,7 @@
         "opened_at": "2026-12-01T17:05+00:00",
         "now": 0.6975,
         "since_open": 0.0522,
-        "since_24h": 0.0025,
+        "since_24h": 0.0004,
         "notable": true
       },
       "pick": {
@@ -1978,7 +1984,7 @@
         "opened_at": "2026-12-01T17:05+00:00",
         "now": 0.5529,
         "since_open": -0.0263,
-        "since_24h": -0.0044,
+        "since_24h": 0.0003,
         "notable": false
       },
       "pick": {
@@ -2149,7 +2155,7 @@
         "opened_at": "2026-12-01T17:05+00:00",
         "now": 0.6027,
         "since_open": 0.0784,
-        "since_24h": -0.0012,
+        "since_24h": -0.0009,
         "notable": true
       },
       "pick": {
@@ -2322,7 +2328,7 @@
         "opened_at": "2026-12-01T17:05+00:00",
         "now": 0.6872,
         "since_open": -0.0419,
-        "since_24h": -0.0078,
+        "since_24h": -0.0037,
         "notable": true
       },
       "pick": {
@@ -2489,7 +2495,7 @@
         "opened_at": "2026-12-01T17:05+00:00",
         "now": 0.792,
         "since_open": 0.09,
-        "since_24h": 0.0009,
+        "since_24h": 0.0001,
         "notable": true
       },
       "pick": {
@@ -2501,8 +2507,8 @@
       "game_id": "401873122",
       "name": "Buffalo Bills at Green Bay Packers",
       "short_name": "BUF @ GB",
-      "status": "In Progress",
-      "completed": false,
+      "status": "Final",
+      "completed": true,
       "neutral_site": false,
       "kickoff_utc": "2026-12-14T01:20:00+00:00",
       "kickoff_et": "2026-12-13T20:20:00-05:00",
@@ -2510,9 +2516,9 @@
       "is_monday_night": false,
       "result": {
         "home_score": 37.0,
-        "away_score": 27.0,
-        "winner": null,
-        "final": false
+        "away_score": 40.0,
+        "winner": "BUF",
+        "final": true
       },
       "home": {
         "abbr": "GB",
@@ -2522,92 +2528,25 @@
         "abbr": "BUF",
         "name": "Buffalo Bills"
       },
-      "odds": {
-        "odds_api_event_id": "c4877c048defcb80e0ab37c0688f37f6",
-        "bookmakers_used": [
-          "draftkings",
-          "fanduel",
-          "betrivers",
-          "betmgm",
-          "bovada",
-          "mybookieag"
-        ],
-        "moneyline": {
-          "home": -537,
-          "away": 350,
-          "avg_hold_pct": 6.75
-        },
-        "fair_moneyline": {
-          "home": -373,
-          "away": 373
-        },
-        "spread": {
-          "home": -5.5,
-          "away": 5.5
-        },
-        "total": 74.5
-      },
-      "kalshi": {
-        "event_ticker": "KXNFLGAME-26DEC13BUFGB",
-        "markets": [
-          {
-            "ticker": "KXNFLGAME-26DEC13BUFGB-GB",
-            "team": "GB",
-            "yes_bid": 0.79,
-            "yes_ask": 0.8,
-            "no_bid": 0.2,
-            "no_ask": 0.21,
-            "yes_prob": 0.795,
-            "method": "bid_ask_midpoint",
-            "volume": null
-          },
-          {
-            "ticker": "KXNFLGAME-26DEC13BUFGB-BUF",
-            "team": "BUF",
-            "yes_bid": 0.2,
-            "yes_ask": 0.21,
-            "no_bid": 0.79,
-            "no_ask": 0.8,
-            "yes_prob": 0.205,
-            "method": "bid_ask_midpoint",
-            "volume": null
-          }
-        ]
-      },
+      "odds": null,
+      "kalshi": null,
       "polymarket": null,
       "probabilities": {
-        "sportsbook_vig_free": {
-          "home": 0.7884,
-          "away": 0.2116
-        },
-        "kalshi": {
-          "home": 0.795,
-          "away": 0.205
-        },
+        "sportsbook_vig_free": null,
+        "kalshi": null,
         "polymarket": null,
-        "combined": {
-          "home": 0.7917,
-          "away": 0.2083
-        },
+        "combined": null,
         "weights": {
-          "sportsbook": 0.5,
-          "kalshi": 0.5,
+          "sportsbook": 0.0,
+          "kalshi": 0.0,
           "polymarket": 0.0
         }
       },
       "public_pct": {
-        "home": 0.0,
-        "away": 1.0
+        "home": 0.14,
+        "away": 0.86
       },
-      "weather": {
-        "summary": "Clear",
-        "icon": "☀️",
-        "temp_f": 31,
-        "wind_mph": 4,
-        "precip_pct": 0,
-        "roof": "open",
-        "rough": false
-      },
+      "weather": null,
       "injuries": {
         "home": [
           {
@@ -2661,12 +2600,6 @@
         ],
         "away": [
           {
-            "name": "Dee Alford",
-            "position": "CB",
-            "status": "Out",
-            "detail": "Alford (arm) has been ruled out for the rest of Sunday's game against the Packers."
-          },
-          {
             "name": "Greg Rousseau",
             "position": "LB",
             "status": "Out",
@@ -2705,38 +2638,19 @@
         ],
         "qb_watch": null
       },
-      "movement": {
-        "since": "2026-12-13T14:12:41+00:00",
-        "home_prob_change": 0.3644,
-        "notable": true,
-        "spread_change": -8.0,
-        "total_change": 23.5
-      },
+      "movement": null,
       "trend": {
         "points": 24,
         "opened": 0.4657,
         "opened_at": "2026-12-01T17:05+00:00",
         "now": 0.7917,
         "since_open": 0.326,
-        "since_24h": 0.3578,
+        "since_24h": 0.3644,
         "notable": true
       },
       "pick": {
-        "team": "GB",
-        "name": "Green Bay Packers",
-        "win_probability": 0.7917,
-        "confidence": "strong",
-        "coin_flip": false,
-        "underdog": "BUF",
-        "underdog_win_probability": 0.2083,
-        "live_upset_candidate": false,
-        "upset_note": null,
-        "public_pick_pct": 0.0,
-        "leverage": 0.7917,
-        "high_leverage_play": false,
-        "underdog_public_pct": 1.0,
-        "underdog_leverage": -0.7917,
-        "high_leverage_underdog": false
+        "team": null,
+        "note": "No sportsbook or prediction-market data available"
       }
     },
     {
@@ -2778,17 +2692,17 @@
           "mybookieag"
         ],
         "moneyline": {
-          "home": -290,
-          "away": 237,
-          "avg_hold_pct": 4.19
+          "home": -275,
+          "away": 226,
+          "avg_hold_pct": 4.08
         },
         "fair_moneyline": {
-          "home": -250,
-          "away": 250
+          "home": -241,
+          "away": 241
         },
         "spread": {
-          "home": -6.5,
-          "away": 6.5
+          "home": -6.0,
+          "away": 6.0
         },
         "total": 37.5
       },
@@ -2798,22 +2712,22 @@
           {
             "ticker": "KXNFLGAME-26DEC14PITJAC-JAC",
             "team": "JAX",
-            "yes_bid": 0.72,
-            "yes_ask": 0.73,
-            "no_bid": 0.27,
-            "no_ask": 0.28,
-            "yes_prob": 0.725,
+            "yes_bid": 0.7,
+            "yes_ask": 0.71,
+            "no_bid": 0.29,
+            "no_ask": 0.3,
+            "yes_prob": 0.705,
             "method": "bid_ask_midpoint",
             "volume": null
           },
           {
             "ticker": "KXNFLGAME-26DEC14PITJAC-PIT",
             "team": "PIT",
-            "yes_bid": 0.27,
-            "yes_ask": 0.28,
-            "no_bid": 0.72,
-            "no_ask": 0.73,
-            "yes_prob": 0.275,
+            "yes_bid": 0.29,
+            "yes_ask": 0.3,
+            "no_bid": 0.7,
+            "no_ask": 0.71,
+            "yes_prob": 0.295,
             "method": "bid_ask_midpoint",
             "volume": null
           }
@@ -2822,17 +2736,17 @@
       "polymarket": null,
       "probabilities": {
         "sportsbook_vig_free": {
-          "home": 0.7142,
-          "away": 0.2858
+          "home": 0.7068,
+          "away": 0.2932
         },
         "kalshi": {
-          "home": 0.725,
-          "away": 0.275
+          "home": 0.705,
+          "away": 0.295
         },
         "polymarket": null,
         "combined": {
-          "home": 0.7196,
-          "away": 0.2804
+          "home": 0.7059,
+          "away": 0.2941
         },
         "weights": {
           "sportsbook": 0.5,
@@ -2841,15 +2755,15 @@
         }
       },
       "public_pct": {
-        "home": 0.88,
-        "away": 0.12
+        "home": 0.87,
+        "away": 0.13
       },
       "weather": {
-        "summary": "Drizzle",
-        "icon": "🌧️",
+        "summary": "Overcast",
+        "icon": "☁️",
         "temp_f": 67,
-        "wind_mph": 6,
-        "precip_pct": 85,
+        "wind_mph": 7,
+        "precip_pct": 50,
         "roof": "open",
         "rough": false
       },
@@ -2903,36 +2817,36 @@
         "qb_watch": null
       },
       "movement": {
-        "since": "2026-12-13T14:12:41+00:00",
-        "home_prob_change": -0.0031,
+        "since": "2026-12-14T04:06:40+00:00",
+        "home_prob_change": -0.0137,
         "notable": false,
-        "spread_change": 0.0,
+        "spread_change": 0.5,
         "total_change": 0.0
       },
       "trend": {
-        "points": 25,
+        "points": 26,
         "opened": 0.6935,
         "opened_at": "2026-12-01T17:05+00:00",
-        "now": 0.7196,
-        "since_open": 0.0261,
-        "since_24h": -0.004,
+        "now": 0.7059,
+        "since_open": 0.0124,
+        "since_24h": -0.0168,
         "notable": false
       },
       "pick": {
         "team": "JAX",
         "name": "Jacksonville Jaguars",
-        "win_probability": 0.7196,
+        "win_probability": 0.7059,
         "confidence": "solid",
         "coin_flip": false,
         "underdog": "PIT",
-        "underdog_win_probability": 0.2804,
+        "underdog_win_probability": 0.2941,
         "live_upset_candidate": false,
         "upset_note": null,
-        "public_pick_pct": 0.88,
-        "leverage": -0.1604,
+        "public_pick_pct": 0.87,
+        "leverage": -0.1641,
         "high_leverage_play": false,
-        "underdog_public_pct": 0.12,
-        "underdog_leverage": 0.1604,
+        "underdog_public_pct": 0.13,
+        "underdog_leverage": 0.1641,
         "high_leverage_underdog": false
       }
     }

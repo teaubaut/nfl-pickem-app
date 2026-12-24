@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T07:07:52+00:00",
+  "generated_at": "2026-12-24T19:22:50+00:00",
   "season": 2026,
   "season_type": 2,
   "week": 16,
@@ -57,14 +57,14 @@
       45
     ]
   },
-  "previous_run": "2026-12-23T19:26:41+00:00",
+  "previous_run": "2026-12-24T07:07:52+00:00",
   "history_file": "history.json",
   "sources": {
     "odds_api": {
       "ok": true,
       "events": 32,
-      "requests_remaining": "353",
-      "requests_used": "147"
+      "requests_remaining": "350",
+      "requests_used": "150"
     },
     "kalshi": {
       "ok": true,
@@ -81,11 +81,11 @@
     },
     "espn_injuries": {
       "ok": true,
-      "teams": 28
+      "teams": 29
     },
     "weather": {
-      "ok": false,
-      "error": "GET https://api.open-meteo.com/v1/forecast?latitude=39.9008%2C41.8623%2C39.7439%2C47.5952%2C39.7601%2C25.958%2C40.8135%2C40.4468%2C39.278%2C39.0489%2C32.7473&longitude=-75.1675%2C-87.6167%2C-105.0201%2C-122.3316%2C-86.1639%2C-80.2389%2C-74.0745%2C-80.0158%2C-76.6227%2C-94.4839%2C-97.0945&hourly=temperature_2m%2Cprecipitation_probability%2Cwind_speed_10m%2Cweather_code&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=UTC&forecast_days=16 failed after 3 attempts: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "games": 11
     },
     "action_network": {
       "ok": true,
@@ -99,13 +99,13 @@
         "game_id": "401873140",
         "matchup": "HOU @ PHI",
         "pick": "HOU",
-        "win_probability": 0.7497,
+        "win_probability": 0.7234,
         "confidence": "solid",
         "live_upset_candidate": false,
         "qb_watch": true,
         "moved": false,
         "optimizer_flip": false,
-        "public_pick_pct": 0.74,
+        "public_pick_pct": 0.77,
         "high_leverage_play": false,
         "high_leverage_underdog": false
       },
@@ -113,13 +113,13 @@
         "game_id": "401873141",
         "matchup": "GB @ CHI",
         "pick": "CHI",
-        "win_probability": 0.6232,
+        "win_probability": 0.6233,
         "confidence": "solid",
         "live_upset_candidate": false,
         "qb_watch": false,
         "moved": false,
         "optimizer_flip": false,
-        "public_pick_pct": 0.87,
+        "public_pick_pct": 0.88,
         "high_leverage_play": false,
         "high_leverage_underdog": true
       },
@@ -127,13 +127,13 @@
         "game_id": "401873142",
         "matchup": "BUF @ DEN",
         "pick": "BUF",
-        "win_probability": 0.6165,
+        "win_probability": 0.6187,
         "confidence": "solid",
         "live_upset_candidate": false,
         "qb_watch": false,
         "moved": false,
         "optimizer_flip": false,
-        "public_pick_pct": 0.85,
+        "public_pick_pct": 0.86,
         "high_leverage_play": false,
         "high_leverage_underdog": true
       },
@@ -141,13 +141,13 @@
         "game_id": "401873143",
         "matchup": "LAR @ SEA",
         "pick": "SEA",
-        "win_probability": 0.6416,
+        "win_probability": 0.6417,
         "confidence": "solid",
         "live_upset_candidate": false,
         "qb_watch": false,
         "moved": false,
         "optimizer_flip": false,
-        "public_pick_pct": 0.82,
+        "public_pick_pct": 0.81,
         "high_leverage_play": false,
         "high_leverage_underdog": true
       },
@@ -155,7 +155,7 @@
         "game_id": "401873145",
         "matchup": "CIN @ IND",
         "pick": "CIN",
-        "win_probability": 0.7672,
+        "win_probability": 0.7683,
         "confidence": "strong",
         "live_upset_candidate": false,
         "qb_watch": true,
@@ -169,7 +169,7 @@
         "game_id": "401873147",
         "matchup": "WSH @ MIN",
         "pick": "MIN",
-        "win_probability": 0.7456,
+        "win_probability": 0.7475,
         "confidence": "solid",
         "live_upset_candidate": false,
         "qb_watch": false,
@@ -183,13 +183,13 @@
         "game_id": "401873146",
         "matchup": "TB @ ATL",
         "pick": "TB",
-        "win_probability": 0.5878,
+        "win_probability": 0.5886,
         "confidence": "lean",
         "live_upset_candidate": false,
         "qb_watch": false,
         "moved": false,
         "optimizer_flip": false,
-        "public_pick_pct": 0.79,
+        "public_pick_pct": 0.82,
         "high_leverage_play": false,
         "high_leverage_underdog": true
       },
@@ -197,13 +197,13 @@
         "game_id": "401873150",
         "matchup": "LAC @ MIA",
         "pick": "LAC",
-        "win_probability": 0.6659,
+        "win_probability": 0.6665,
         "confidence": "solid",
         "live_upset_candidate": false,
         "qb_watch": false,
         "moved": false,
         "optimizer_flip": false,
-        "public_pick_pct": 0.88,
+        "public_pick_pct": 0.89,
         "high_leverage_play": false,
         "high_leverage_underdog": false
       },
@@ -211,13 +211,13 @@
         "game_id": "401873148",
         "matchup": "ARI @ NO",
         "pick": "NO",
-        "win_probability": 0.7156,
+        "win_probability": 0.7116,
         "confidence": "solid",
         "live_upset_candidate": false,
         "qb_watch": true,
         "moved": false,
         "optimizer_flip": false,
-        "public_pick_pct": 0.94,
+        "public_pick_pct": 0.95,
         "high_leverage_play": false,
         "high_leverage_underdog": false
       },
@@ -225,13 +225,13 @@
         "game_id": "401873151",
         "matchup": "NE @ NYJ",
         "pick": "NYJ",
-        "win_probability": 0.571,
+        "win_probability": 0.5711,
         "confidence": "lean",
         "live_upset_candidate": true,
         "qb_watch": true,
         "moved": false,
         "optimizer_flip": false,
-        "public_pick_pct": 0.34,
+        "public_pick_pct": 0.35,
         "high_leverage_play": true,
         "high_leverage_underdog": false
       },
@@ -239,13 +239,13 @@
         "game_id": "401873144",
         "matchup": "CAR @ PIT",
         "pick": "CAR",
-        "win_probability": 0.5969,
+        "win_probability": 0.5942,
         "confidence": "lean",
         "live_upset_candidate": false,
         "qb_watch": true,
         "moved": false,
         "optimizer_flip": false,
-        "public_pick_pct": 0.84,
+        "public_pick_pct": 0.8,
         "high_leverage_play": false,
         "high_leverage_underdog": true
       },
@@ -253,27 +253,27 @@
         "game_id": "401873149",
         "matchup": "CLE @ BAL",
         "pick": "BAL",
-        "win_probability": 0.5934,
+        "win_probability": 0.5931,
         "confidence": "lean",
         "live_upset_candidate": false,
         "qb_watch": false,
         "moved": false,
         "optimizer_flip": false,
-        "public_pick_pct": 0.46,
-        "high_leverage_play": false,
+        "public_pick_pct": 0.43,
+        "high_leverage_play": true,
         "high_leverage_underdog": false
       },
       {
         "game_id": "401873152",
         "matchup": "TEN @ LV",
         "pick": "LV",
-        "win_probability": 0.5844,
+        "win_probability": 0.5874,
         "confidence": "lean",
         "live_upset_candidate": false,
         "qb_watch": false,
         "moved": false,
         "optimizer_flip": false,
-        "public_pick_pct": 0.83,
+        "public_pick_pct": 0.86,
         "high_leverage_play": false,
         "high_leverage_underdog": true
       },
@@ -281,7 +281,7 @@
         "game_id": "401873153",
         "matchup": "SF @ KC",
         "pick": "KC",
-        "win_probability": 0.3843,
+        "win_probability": 0.3838,
         "confidence": "upset",
         "live_upset_candidate": false,
         "qb_watch": false,
@@ -295,13 +295,13 @@
         "game_id": "401873154",
         "matchup": "JAX @ DAL",
         "pick": "DAL",
-        "win_probability": 0.3536,
+        "win_probability": 0.3556,
         "confidence": "upset",
         "live_upset_candidate": false,
         "qb_watch": true,
         "moved": false,
         "optimizer_flip": true,
-        "public_pick_pct": 0.07,
+        "public_pick_pct": 0.06,
         "high_leverage_play": true,
         "high_leverage_underdog": false
       },
@@ -309,7 +309,7 @@
         "game_id": "401873155",
         "matchup": "NYG @ DET",
         "pick": "DET",
-        "win_probability": 0.7079,
+        "win_probability": 0.71,
         "confidence": "solid",
         "live_upset_candidate": false,
         "qb_watch": true,
@@ -325,13 +325,13 @@
         "game_id": "401873151",
         "matchup": "NE @ NYJ",
         "pick": "NYJ",
-        "win_probability": 0.571,
+        "win_probability": 0.5711,
         "confidence": "lean",
         "live_upset_candidate": true,
         "qb_watch": true,
         "moved": false,
         "optimizer_flip": false,
-        "public_pick_pct": 0.34,
+        "public_pick_pct": 0.35,
         "high_leverage_play": true,
         "high_leverage_underdog": false
       }
@@ -347,30 +347,30 @@
     "flipped": [
       {
         "rank": 1,
-        "game_id": "401873153",
-        "matchup": "SF @ KC",
-        "pick": "KC",
-        "over": "SF",
-        "spread": 3.0,
-        "underdog_leverage": 0.2843,
-        "win_probability": 0.3843,
-        "public_pick_pct": 0.1,
-        "expected_wins_cost": 0.2314
-      },
-      {
-        "rank": 2,
         "game_id": "401873154",
         "matchup": "JAX @ DAL",
         "pick": "DAL",
         "over": "JAX",
         "spread": 3.5,
-        "underdog_leverage": 0.2836,
-        "win_probability": 0.3536,
-        "public_pick_pct": 0.07,
-        "expected_wins_cost": 0.2928
+        "underdog_leverage": 0.2956,
+        "win_probability": 0.3556,
+        "public_pick_pct": 0.06,
+        "expected_wins_cost": 0.2888
+      },
+      {
+        "rank": 2,
+        "game_id": "401873153",
+        "matchup": "SF @ KC",
+        "pick": "KC",
+        "over": "SF",
+        "spread": 3.0,
+        "underdog_leverage": 0.2838,
+        "win_probability": 0.3838,
+        "public_pick_pct": 0.1,
+        "expected_wins_cost": 0.2324
       }
     ],
-    "expected_wins_cost": 0.5242,
+    "expected_wins_cost": 0.5212,
     "note": null
   },
   "monday_night_football": [
@@ -453,17 +453,17 @@
           "bovada"
         ],
         "moneyline": {
-          "home": 275,
-          "away": -345,
-          "avg_hold_pct": 4.32
+          "home": 241,
+          "away": -298,
+          "avg_hold_pct": 4.13
         },
         "fair_moneyline": {
-          "home": 291,
-          "away": -291
+          "home": 260,
+          "away": -260
         },
         "spread": {
-          "home": 7.0,
-          "away": -7.0
+          "home": 6.5,
+          "away": -6.5
         },
         "total": 35.5
       },
@@ -473,22 +473,22 @@
           {
             "ticker": "KXNFLGAME-26DEC24HOUPHI-PHI",
             "team": "PHI",
-            "yes_bid": 0.24,
-            "yes_ask": 0.25,
-            "no_bid": 0.75,
-            "no_ask": 0.76,
-            "yes_prob": 0.245,
+            "yes_bid": 0.27,
+            "yes_ask": 0.28,
+            "no_bid": 0.72,
+            "no_ask": 0.73,
+            "yes_prob": 0.275,
             "method": "bid_ask_midpoint",
             "volume": null
           },
           {
             "ticker": "KXNFLGAME-26DEC24HOUPHI-HOU",
             "team": "HOU",
-            "yes_bid": 0.75,
-            "yes_ask": 0.76,
-            "no_bid": 0.24,
-            "no_ask": 0.25,
-            "yes_prob": 0.755,
+            "yes_bid": 0.72,
+            "yes_ask": 0.73,
+            "no_bid": 0.27,
+            "no_ask": 0.28,
+            "yes_prob": 0.725,
             "method": "bid_ask_midpoint",
             "volume": null
           }
@@ -497,17 +497,17 @@
       "polymarket": null,
       "probabilities": {
         "sportsbook_vig_free": {
-          "home": 0.2556,
-          "away": 0.7444
+          "home": 0.2781,
+          "away": 0.7219
         },
         "kalshi": {
-          "home": 0.245,
-          "away": 0.755
+          "home": 0.275,
+          "away": 0.725
         },
         "polymarket": null,
         "combined": {
-          "home": 0.2503,
-          "away": 0.7497
+          "home": 0.2766,
+          "away": 0.7234
         },
         "weights": {
           "sportsbook": 0.5,
@@ -516,10 +516,18 @@
         }
       },
       "public_pct": {
-        "home": 0.26,
-        "away": 0.74
+        "home": 0.23,
+        "away": 0.77
       },
-      "weather": null,
+      "weather": {
+        "summary": "Rain",
+        "icon": "🌧️",
+        "temp_f": 61,
+        "wind_mph": 9,
+        "precip_pct": 93,
+        "roof": "open",
+        "rough": false
+      },
       "injuries": {
         "home": [
           {
@@ -550,7 +558,7 @@
             "name": "Saquon Barkley",
             "position": "RB",
             "status": "Injured Reserve",
-            "detail": "The Eagles are placing Barkley (neck) on injured reserve, Adam Schefter of ESPN reports."
+            "detail": "The Eagles placed Barkley (neck) on injured reserve Wednesday."
           },
           {
             "name": "Will Shipley",
@@ -582,7 +590,7 @@
             "name": "Henry To'oTo'o",
             "position": "LB",
             "status": "Out",
-            "detail": "To'oTo'o (hand) has been ruled out ahead of Thursday night's game against the Eagles."
+            "detail": "To'oTo'o (hand/shoulder) has been ruled out ahead of Thursday night's game against the Eagles."
           },
           {
             "name": "Marlin Klein",
@@ -606,36 +614,36 @@
         ]
       },
       "movement": {
-        "since": "2026-12-23T19:26:41+00:00",
-        "home_prob_change": 0.0023,
+        "since": "2026-12-24T07:07:52+00:00",
+        "home_prob_change": 0.0263,
         "notable": false,
-        "spread_change": 0.0,
-        "total_change": -0.5
+        "spread_change": -0.5,
+        "total_change": 0.0
       },
       "trend": {
-        "points": 21,
+        "points": 22,
         "opened": 0.3922,
         "opened_at": "2026-12-15T10:32+00:00",
-        "now": 0.2503,
-        "since_open": -0.1419,
-        "since_24h": 0.0041,
+        "now": 0.2766,
+        "since_open": -0.1156,
+        "since_24h": 0.0304,
         "notable": true
       },
       "pick": {
         "team": "HOU",
         "name": "Houston Texans",
-        "win_probability": 0.7497,
+        "win_probability": 0.7234,
         "confidence": "solid",
         "coin_flip": false,
         "underdog": "PHI",
-        "underdog_win_probability": 0.2503,
+        "underdog_win_probability": 0.2766,
         "live_upset_candidate": false,
         "upset_note": null,
-        "public_pick_pct": 0.74,
-        "leverage": 0.0097,
+        "public_pick_pct": 0.77,
+        "leverage": -0.0466,
         "high_leverage_play": false,
-        "underdog_public_pct": 0.26,
-        "underdog_leverage": -0.0097,
+        "underdog_public_pct": 0.23,
+        "underdog_leverage": 0.0466,
         "high_leverage_underdog": false
       }
     },
@@ -722,8 +730,8 @@
       "polymarket": null,
       "probabilities": {
         "sportsbook_vig_free": {
-          "home": 0.6215,
-          "away": 0.3785
+          "home": 0.6216,
+          "away": 0.3784
         },
         "kalshi": {
           "home": 0.625,
@@ -731,8 +739,8 @@
         },
         "polymarket": null,
         "combined": {
-          "home": 0.6232,
-          "away": 0.3768
+          "home": 0.6233,
+          "away": 0.3767
         },
         "weights": {
           "sportsbook": 0.5,
@@ -741,23 +749,43 @@
         }
       },
       "public_pct": {
-        "home": 0.87,
-        "away": 0.13
+        "home": 0.88,
+        "away": 0.12
       },
-      "weather": null,
+      "weather": {
+        "summary": "Clear",
+        "icon": "☀️",
+        "temp_f": 26,
+        "wind_mph": 16,
+        "precip_pct": 0,
+        "roof": "open",
+        "rough": false
+      },
       "injuries": {
         "home": [
           {
+            "name": "Buddy Johnson",
+            "position": "LB",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Clark Phillips III",
+            "position": "CB",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
             "name": "Elijah Hicks",
             "position": "S",
-            "status": "Doubtful",
-            "detail": "Bears coach Ben Johnson said Sunday that Hicks (toe) isn't expected to play on Christmas Day against Green Bay, Courtney Cronin of ESPN.com "
+            "status": "Out",
+            "detail": "out"
           },
           {
             "name": "Kyler Gordon",
             "position": "CB",
-            "status": "Doubtful",
-            "detail": "Gordon (hamstring) is expected to miss Friday's game versus the Packers and is considered week-to-week, Ian Rapoport of NFL Network reports."
+            "status": "Out",
+            "detail": "out"
           },
           {
             "name": "Ozzy Trapilo",
@@ -776,8 +804,8 @@
           {
             "name": "Brandon Cisse",
             "position": "CB",
-            "status": "Doubtful",
-            "detail": "doubtful"
+            "status": "Out",
+            "detail": "out"
           },
           {
             "name": "Collin Oliver",
@@ -790,6 +818,12 @@
             "position": "TE",
             "status": "Injured Reserve",
             "detail": "Packers head coach Matt LaFleur said Monday that he's not planning on Whyle (concussion) returning from injured reserve this season, Rob Dem"
+          },
+          {
+            "name": "Kamal Hadden",
+            "position": "CB",
+            "status": "Out",
+            "detail": "out"
           },
           {
             "name": "Karl Brooks",
@@ -813,36 +847,36 @@
         "qb_watch": null
       },
       "movement": {
-        "since": "2026-12-23T19:26:41+00:00",
-        "home_prob_change": 0.0017,
+        "since": "2026-12-24T07:07:52+00:00",
+        "home_prob_change": 0.0001,
         "notable": false,
         "spread_change": 0.0,
-        "total_change": -0.5
+        "total_change": 0.0
       },
       "trend": {
-        "points": 21,
+        "points": 22,
         "opened": 0.701,
         "opened_at": "2026-12-15T10:32+00:00",
-        "now": 0.6232,
-        "since_open": -0.0778,
-        "since_24h": 0.0002,
+        "now": 0.6233,
+        "since_open": -0.0777,
+        "since_24h": 0.0003,
         "notable": true
       },
       "pick": {
         "team": "CHI",
         "name": "Chicago Bears",
-        "win_probability": 0.6232,
+        "win_probability": 0.6233,
         "confidence": "solid",
         "coin_flip": false,
         "underdog": "GB",
-        "underdog_win_probability": 0.3768,
+        "underdog_win_probability": 0.3767,
         "live_upset_candidate": false,
         "upset_note": null,
-        "public_pick_pct": 0.87,
-        "leverage": -0.2468,
+        "public_pick_pct": 0.88,
+        "leverage": -0.2567,
         "high_leverage_play": false,
-        "underdog_public_pct": 0.13,
-        "underdog_leverage": 0.2468,
+        "underdog_public_pct": 0.12,
+        "underdog_leverage": 0.2567,
         "high_leverage_underdog": true
       }
     },
@@ -886,12 +920,12 @@
         ],
         "moneyline": {
           "home": 150,
-          "away": -178,
-          "avg_hold_pct": 4.05
+          "away": -175,
+          "avg_hold_pct": 4.04
         },
         "fair_moneyline": {
-          "home": 159,
-          "away": -159
+          "home": 158,
+          "away": -158
         },
         "spread": {
           "home": 3.0,
@@ -905,11 +939,11 @@
           {
             "ticker": "KXNFLGAME-26DEC25BUFDEN-DEN",
             "team": "DEN",
-            "yes_bid": 0.38,
-            "yes_ask": 0.39,
-            "no_bid": 0.61,
-            "no_ask": 0.62,
-            "yes_prob": 0.385,
+            "yes_bid": 0.37,
+            "yes_ask": 0.38,
+            "no_bid": 0.62,
+            "no_ask": 0.63,
+            "yes_prob": 0.375,
             "method": "bid_ask_midpoint",
             "volume": null
           },
@@ -929,17 +963,17 @@
       "polymarket": null,
       "probabilities": {
         "sportsbook_vig_free": {
-          "home": 0.3859,
-          "away": 0.6141
+          "home": 0.3877,
+          "away": 0.6123
         },
         "kalshi": {
-          "home": 0.3812,
-          "away": 0.6188
+          "home": 0.375,
+          "away": 0.625
         },
         "polymarket": null,
         "combined": {
-          "home": 0.3835,
-          "away": 0.6165
+          "home": 0.3813,
+          "away": 0.6187
         },
         "weights": {
           "sportsbook": 0.5,
@@ -948,12 +982,27 @@
         }
       },
       "public_pct": {
-        "home": 0.15,
-        "away": 0.85
+        "home": 0.14,
+        "away": 0.86
       },
-      "weather": null,
+      "weather": {
+        "summary": "Mostly clear",
+        "icon": "🌤️",
+        "temp_f": 57,
+        "wind_mph": 7,
+        "precip_pct": 0,
+        "roof": "open",
+        "rough": false
+      },
       "injuries": {
-        "home": [],
+        "home": [
+          {
+            "name": "Alex Singleton",
+            "position": "LB",
+            "status": "Out",
+            "detail": "Singleton had a clean-up procedure to address a high-ankle sprain and is expected to be out of action for the remainder of the regular seaso"
+          }
+        ],
         "away": [
           {
             "name": "Dee Alford",
@@ -977,36 +1026,36 @@
         "qb_watch": null
       },
       "movement": {
-        "since": "2026-12-23T19:26:41+00:00",
-        "home_prob_change": -0.0026,
+        "since": "2026-12-24T07:07:52+00:00",
+        "home_prob_change": -0.0022,
         "notable": false,
         "spread_change": 0.0,
         "total_change": 0.0
       },
       "trend": {
-        "points": 21,
+        "points": 22,
         "opened": 0.4724,
         "opened_at": "2026-12-15T10:32+00:00",
-        "now": 0.3835,
-        "since_open": -0.0889,
-        "since_24h": -0.0027,
+        "now": 0.3813,
+        "since_open": -0.0911,
+        "since_24h": -0.0049,
         "notable": true
       },
       "pick": {
         "team": "BUF",
         "name": "Buffalo Bills",
-        "win_probability": 0.6165,
+        "win_probability": 0.6187,
         "confidence": "solid",
         "coin_flip": false,
         "underdog": "DEN",
-        "underdog_win_probability": 0.3835,
+        "underdog_win_probability": 0.3813,
         "live_upset_candidate": false,
         "upset_note": null,
-        "public_pick_pct": 0.85,
-        "leverage": -0.2335,
+        "public_pick_pct": 0.86,
+        "leverage": -0.2413,
         "high_leverage_play": false,
-        "underdog_public_pct": 0.15,
-        "underdog_leverage": 0.2335,
+        "underdog_public_pct": 0.14,
+        "underdog_leverage": 0.2413,
         "high_leverage_underdog": true
       }
     },
@@ -1054,14 +1103,14 @@
           "avg_hold_pct": 3.93
         },
         "fair_moneyline": {
-          "home": -176,
-          "away": 176
+          "home": -177,
+          "away": 177
         },
         "spread": {
           "home": -3.5,
           "away": 3.5
         },
-        "total": 40.0
+        "total": 39.0
       },
       "kalshi": {
         "event_ticker": "KXNFLGAME-26DEC25LARSEA",
@@ -1093,8 +1142,8 @@
       "polymarket": null,
       "probabilities": {
         "sportsbook_vig_free": {
-          "home": 0.6382,
-          "away": 0.3618
+          "home": 0.6385,
+          "away": 0.3615
         },
         "kalshi": {
           "home": 0.645,
@@ -1102,8 +1151,8 @@
         },
         "polymarket": null,
         "combined": {
-          "home": 0.6416,
-          "away": 0.3584
+          "home": 0.6417,
+          "away": 0.3583
         },
         "weights": {
           "sportsbook": 0.5,
@@ -1112,10 +1161,18 @@
         }
       },
       "public_pct": {
-        "home": 0.82,
-        "away": 0.18
+        "home": 0.81,
+        "away": 0.19
       },
-      "weather": null,
+      "weather": {
+        "summary": "Overcast",
+        "icon": "☁️",
+        "temp_f": 42,
+        "wind_mph": 5,
+        "precip_pct": 2,
+        "roof": "open",
+        "rough": false
+      },
       "injuries": {
         "home": [
           {
@@ -1160,36 +1217,36 @@
         "qb_watch": null
       },
       "movement": {
-        "since": "2026-12-23T19:26:41+00:00",
-        "home_prob_change": 0.0056,
+        "since": "2026-12-24T07:07:52+00:00",
+        "home_prob_change": 0.0001,
         "notable": false,
         "spread_change": 0.0,
-        "total_change": -0.5
+        "total_change": -1.0
       },
       "trend": {
-        "points": 19,
+        "points": 20,
         "opened": 0.6634,
         "opened_at": "2026-12-15T10:32+00:00",
-        "now": 0.6416,
-        "since_open": -0.0218,
-        "since_24h": 0.0051,
+        "now": 0.6417,
+        "since_open": -0.0217,
+        "since_24h": 0.0052,
         "notable": false
       },
       "pick": {
         "team": "SEA",
         "name": "Seattle Seahawks",
-        "win_probability": 0.6416,
+        "win_probability": 0.6417,
         "confidence": "solid",
         "coin_flip": false,
         "underdog": "LAR",
-        "underdog_win_probability": 0.3584,
+        "underdog_win_probability": 0.3583,
         "live_upset_candidate": false,
         "upset_note": null,
-        "public_pick_pct": 0.82,
-        "leverage": -0.1784,
+        "public_pick_pct": 0.81,
+        "leverage": -0.1683,
         "high_leverage_play": false,
-        "underdog_public_pct": 0.18,
-        "underdog_leverage": 0.1784,
+        "underdog_public_pct": 0.19,
+        "underdog_leverage": 0.1683,
         "high_leverage_underdog": true
       }
     },
@@ -1232,13 +1289,13 @@
           "bovada"
         ],
         "moneyline": {
-          "home": 296,
-          "away": -375,
-          "avg_hold_pct": 4.26
+          "home": 303,
+          "away": -380,
+          "avg_hold_pct": 4.24
         },
         "fair_moneyline": {
-          "home": 316,
-          "away": -316
+          "home": 320,
+          "away": -320
         },
         "spread": {
           "home": 7.5,
@@ -1276,8 +1333,8 @@
       "polymarket": null,
       "probabilities": {
         "sportsbook_vig_free": {
-          "home": 0.2407,
-          "away": 0.7593
+          "home": 0.2384,
+          "away": 0.7616
         },
         "kalshi": {
           "home": 0.225,
@@ -1285,8 +1342,8 @@
         },
         "polymarket": null,
         "combined": {
-          "home": 0.2328,
-          "away": 0.7672
+          "home": 0.2317,
+          "away": 0.7683
         },
         "weights": {
           "sportsbook": 0.5,
@@ -1298,7 +1355,15 @@
         "home": 0.04,
         "away": 0.96
       },
-      "weather": null,
+      "weather": {
+        "summary": "Overcast",
+        "icon": "☁️",
+        "temp_f": 44,
+        "wind_mph": 10,
+        "precip_pct": 3,
+        "roof": "retractable",
+        "rough": true
+      },
       "injuries": {
         "home": [
           {
@@ -1326,6 +1391,12 @@
             "detail": "The Colts placed Stewart (calf) on injured reserve Tuesday."
           },
           {
+            "name": "Justin Walley",
+            "position": "CB",
+            "status": "Out",
+            "detail": "Walley (concussion) has been ruled out for Saturday's matchup against Cincinnati, Mike Chappell of Fox 59 News Indianapolis reports."
+          },
+          {
             "name": "Will Mallory",
             "position": "TE",
             "status": "Injured Reserve",
@@ -1344,6 +1415,12 @@
             "position": "DE",
             "status": "Out",
             "detail": "Johnson (shoulder) has been ruled out for Sunday's game against the Colts, Paul Dehner Jr. of The Athletic reports."
+          },
+          {
+            "name": "Kyle Dugger",
+            "position": "S",
+            "status": "Out",
+            "detail": "Dugger (ankle) has been ruled out for Saturday's clash against the Colts, Charlie Goldsmith of Fox 19 Now Cincinnati reports."
           },
           {
             "name": "Oren Burks",
@@ -1367,36 +1444,36 @@
         ]
       },
       "movement": {
-        "since": "2026-12-23T19:26:41+00:00",
-        "home_prob_change": -0.0177,
+        "since": "2026-12-24T07:07:52+00:00",
+        "home_prob_change": -0.0011,
         "notable": false,
-        "spread_change": 0.5,
+        "spread_change": 0.0,
         "total_change": 0.0
       },
       "trend": {
-        "points": 18,
+        "points": 19,
         "opened": 0.1782,
         "opened_at": "2026-12-15T20:03+00:00",
-        "now": 0.2328,
-        "since_open": 0.0546,
-        "since_24h": -0.0178,
+        "now": 0.2317,
+        "since_open": 0.0535,
+        "since_24h": -0.0189,
         "notable": true
       },
       "pick": {
         "team": "CIN",
         "name": "Cincinnati Bengals",
-        "win_probability": 0.7672,
+        "win_probability": 0.7683,
         "confidence": "strong",
         "coin_flip": false,
         "underdog": "IND",
-        "underdog_win_probability": 0.2328,
+        "underdog_win_probability": 0.2317,
         "live_upset_candidate": false,
         "upset_note": null,
         "public_pick_pct": 0.96,
-        "leverage": -0.1928,
+        "leverage": -0.1917,
         "high_leverage_play": false,
         "underdog_public_pct": 0.04,
-        "underdog_leverage": 0.1928,
+        "underdog_leverage": 0.1917,
         "high_leverage_underdog": false
       }
     },
@@ -1439,13 +1516,13 @@
           "bovada"
         ],
         "moneyline": {
-          "home": -335,
-          "away": 265,
-          "avg_hold_pct": 4.32
+          "home": -340,
+          "away": 272,
+          "avg_hold_pct": 4.35
         },
         "fair_moneyline": {
-          "home": -279,
-          "away": 279
+          "home": -285,
+          "away": 285
         },
         "spread": {
           "home": -7.0,
@@ -1483,8 +1560,8 @@
       "polymarket": null,
       "probabilities": {
         "sportsbook_vig_free": {
-          "home": 0.7361,
-          "away": 0.2639
+          "home": 0.7401,
+          "away": 0.2599
         },
         "kalshi": {
           "home": 0.755,
@@ -1492,8 +1569,8 @@
         },
         "polymarket": null,
         "combined": {
-          "home": 0.7456,
-          "away": 0.2544
+          "home": 0.7475,
+          "away": 0.2525
         },
         "weights": {
           "sportsbook": 0.5,
@@ -1532,6 +1609,12 @@
         ],
         "away": [
           {
+            "name": "Charles Omenihu",
+            "position": "DE",
+            "status": "Out",
+            "detail": "Omenihu (calf) has been ruled out for Saturday's Week 16 battle versus the Vikings, Tashan Reed of The Washington Post reports."
+          },
+          {
             "name": "Drew Stevens",
             "position": "PK",
             "status": "Injured Reserve",
@@ -1540,49 +1623,49 @@
           {
             "name": "Quan Martin",
             "position": "S",
-            "status": "Doubtful",
-            "detail": "Martin (groin) is unlikely to play in Week 16 versus the Vikings, John Keim of ESPN.com reports."
+            "status": "Out",
+            "detail": "Commanders head coach Dan Quinn said Thursday that Martin (groin) won't play Saturday versus the Vikings, Tashan Reed of The Washington Post"
           },
           {
             "name": "Treylon Burks",
             "position": "WR",
-            "status": "Doubtful",
-            "detail": "Burks (quadriceps) isn't on the field for Wednesday's practice, Martenzie Johnson of WashingtonSun.com reports."
+            "status": "Out",
+            "detail": "Burks (quadriceps) won't play Saturday against Minnesota, Tashan Reed of The Washington Post reports."
           }
         ],
         "qb_watch": null
       },
       "movement": {
-        "since": "2026-12-23T19:26:41+00:00",
-        "home_prob_change": 0.0016,
+        "since": "2026-12-24T07:07:52+00:00",
+        "home_prob_change": 0.0019,
         "notable": false,
         "spread_change": 0.0,
         "total_change": 0.0
       },
       "trend": {
-        "points": 20,
+        "points": 21,
         "opened": 0.7015,
         "opened_at": "2026-12-15T20:03+00:00",
-        "now": 0.7456,
-        "since_open": 0.0441,
-        "since_24h": 0.0008,
+        "now": 0.7475,
+        "since_open": 0.046,
+        "since_24h": 0.0027,
         "notable": true
       },
       "pick": {
         "team": "MIN",
         "name": "Minnesota Vikings",
-        "win_probability": 0.7456,
+        "win_probability": 0.7475,
         "confidence": "solid",
         "coin_flip": false,
         "underdog": "WSH",
-        "underdog_win_probability": 0.2544,
+        "underdog_win_probability": 0.2525,
         "live_upset_candidate": false,
         "upset_note": null,
         "public_pick_pct": 0.96,
-        "leverage": -0.2144,
+        "leverage": -0.2125,
         "high_leverage_play": false,
         "underdog_public_pct": 0.04,
-        "underdog_leverage": 0.2144,
+        "underdog_leverage": 0.2125,
         "high_leverage_underdog": false
       }
     },
@@ -1626,12 +1709,12 @@
         ],
         "moneyline": {
           "home": 130,
-          "away": -150,
-          "avg_hold_pct": 4.14
+          "away": -154,
+          "avg_hold_pct": 4.12
         },
         "fair_moneyline": {
-          "home": 138,
-          "away": -138
+          "home": 139,
+          "away": -139
         },
         "spread": {
           "home": 3.0,
@@ -1669,8 +1752,8 @@
       "polymarket": null,
       "probabilities": {
         "sportsbook_vig_free": {
-          "home": 0.4194,
-          "away": 0.5806
+          "home": 0.4178,
+          "away": 0.5822
         },
         "kalshi": {
           "home": 0.405,
@@ -1678,8 +1761,8 @@
         },
         "polymarket": null,
         "combined": {
-          "home": 0.4122,
-          "away": 0.5878
+          "home": 0.4114,
+          "away": 0.5886
         },
         "weights": {
           "sportsbook": 0.5,
@@ -1688,8 +1771,8 @@
         }
       },
       "public_pct": {
-        "home": 0.21,
-        "away": 0.79
+        "home": 0.18,
+        "away": 0.82
       },
       "weather": {
         "roof": "dome",
@@ -1702,7 +1785,7 @@
             "name": "Bucky Irving",
             "position": "RB",
             "status": "Doubtful",
-            "detail": "Irving (personal/ankle) wasn't present for Wednesday's practice, Greg Auman of Fox Sports reports."
+            "detail": "Irving (personal/ankle) wasn't spotted at Thursday's practice, River Wells of SI.com reports."
           },
           {
             "name": "Kameron Johnson",
@@ -1726,36 +1809,36 @@
         "qb_watch": null
       },
       "movement": {
-        "since": "2026-12-23T19:26:41+00:00",
-        "home_prob_change": 0.0006,
+        "since": "2026-12-24T07:07:52+00:00",
+        "home_prob_change": -0.0008,
         "notable": false,
         "spread_change": 0.0,
         "total_change": 0.0
       },
       "trend": {
-        "points": 17,
+        "points": 18,
         "opened": 0.36,
         "opened_at": "2026-12-15T20:03+00:00",
-        "now": 0.4122,
-        "since_open": 0.0522,
-        "since_24h": 0.0003,
+        "now": 0.4114,
+        "since_open": 0.0514,
+        "since_24h": -0.0005,
         "notable": true
       },
       "pick": {
         "team": "TB",
         "name": "Tampa Bay Buccaneers",
-        "win_probability": 0.5878,
+        "win_probability": 0.5886,
         "confidence": "lean",
         "coin_flip": false,
         "underdog": "ATL",
-        "underdog_win_probability": 0.4122,
+        "underdog_win_probability": 0.4114,
         "live_upset_candidate": false,
         "upset_note": null,
-        "public_pick_pct": 0.79,
-        "leverage": -0.2022,
+        "public_pick_pct": 0.82,
+        "leverage": -0.2314,
         "high_leverage_play": false,
-        "underdog_public_pct": 0.21,
-        "underdog_leverage": 0.2022,
+        "underdog_public_pct": 0.18,
+        "underdog_leverage": 0.2314,
         "high_leverage_underdog": true
       }
     },
@@ -1798,13 +1881,13 @@
           "bovada"
         ],
         "moneyline": {
-          "home": 180,
+          "home": 184,
           "away": -222,
-          "avg_hold_pct": 4.2
+          "avg_hold_pct": 4.22
         },
         "fair_moneyline": {
-          "home": 194,
-          "away": -194
+          "home": 195,
+          "away": -195
         },
         "spread": {
           "home": 4.0,
@@ -1842,8 +1925,8 @@
       "polymarket": null,
       "probabilities": {
         "sportsbook_vig_free": {
-          "home": 0.34,
-          "away": 0.66
+          "home": 0.3386,
+          "away": 0.6614
         },
         "kalshi": {
           "home": 0.3283,
@@ -1851,8 +1934,8 @@
         },
         "polymarket": null,
         "combined": {
-          "home": 0.3341,
-          "away": 0.6659
+          "home": 0.3335,
+          "away": 0.6665
         },
         "weights": {
           "sportsbook": 0.5,
@@ -1861,12 +1944,26 @@
         }
       },
       "public_pct": {
-        "home": 0.12,
-        "away": 0.88
+        "home": 0.11,
+        "away": 0.89
       },
-      "weather": null,
+      "weather": {
+        "summary": "Partly cloudy",
+        "icon": "⛅",
+        "temp_f": 77,
+        "wind_mph": 7,
+        "precip_pct": 32,
+        "roof": "open",
+        "rough": false
+      },
       "injuries": {
         "home": [
+          {
+            "name": "Jalen Reagor",
+            "position": "WR",
+            "status": "Doubtful",
+            "detail": "Head coach Jeff Hafley said Wednesday that Reagor (groin) is unlikely to suit up Sunday against the Chargers, Joe Schad of The Palm Beach Po"
+          },
           {
             "name": "Trey Moore",
             "position": "LB",
@@ -1885,36 +1982,36 @@
         "qb_watch": null
       },
       "movement": {
-        "since": "2026-12-23T19:26:41+00:00",
-        "home_prob_change": -0.0004,
+        "since": "2026-12-24T07:07:52+00:00",
+        "home_prob_change": -0.0006,
         "notable": false,
         "spread_change": 0.0,
-        "total_change": 0.5
+        "total_change": 0.0
       },
       "trend": {
-        "points": 18,
+        "points": 19,
         "opened": 0.445,
         "opened_at": "2026-12-15T10:32+00:00",
-        "now": 0.3341,
-        "since_open": -0.1109,
-        "since_24h": 0.001,
+        "now": 0.3335,
+        "since_open": -0.1115,
+        "since_24h": 0.0004,
         "notable": true
       },
       "pick": {
         "team": "LAC",
         "name": "Los Angeles Chargers",
-        "win_probability": 0.6659,
+        "win_probability": 0.6665,
         "confidence": "solid",
         "coin_flip": false,
         "underdog": "MIA",
-        "underdog_win_probability": 0.3341,
+        "underdog_win_probability": 0.3335,
         "live_upset_candidate": false,
         "upset_note": null,
-        "public_pick_pct": 0.88,
-        "leverage": -0.2141,
+        "public_pick_pct": 0.89,
+        "leverage": -0.2235,
         "high_leverage_play": false,
-        "underdog_public_pct": 0.12,
-        "underdog_leverage": 0.2141,
+        "underdog_public_pct": 0.11,
+        "underdog_leverage": 0.2235,
         "high_leverage_underdog": false
       }
     },
@@ -1957,13 +2054,13 @@
           "bovada"
         ],
         "moneyline": {
-          "home": -276,
+          "home": -275,
           "away": 226,
-          "avg_hold_pct": 4.27
+          "avg_hold_pct": 4.3
         },
         "fair_moneyline": {
-          "home": -240,
-          "away": 240
+          "home": -239,
+          "away": 239
         },
         "spread": {
           "home": -6.5,
@@ -1988,11 +2085,11 @@
           {
             "ticker": "KXNFLGAME-26DEC27ARINO-ARI",
             "team": "ARI",
-            "yes_bid": 0.27,
-            "yes_ask": 0.28,
-            "no_bid": 0.72,
-            "no_ask": 0.73,
-            "yes_prob": 0.275,
+            "yes_bid": 0.28,
+            "yes_ask": 0.29,
+            "no_bid": 0.71,
+            "no_ask": 0.72,
+            "yes_prob": 0.285,
             "method": "bid_ask_midpoint",
             "volume": null
           }
@@ -2001,17 +2098,17 @@
       "polymarket": null,
       "probabilities": {
         "sportsbook_vig_free": {
-          "home": 0.7062,
-          "away": 0.2938
+          "home": 0.7054,
+          "away": 0.2946
         },
         "kalshi": {
-          "home": 0.725,
-          "away": 0.275
+          "home": 0.7178,
+          "away": 0.2822
         },
         "polymarket": null,
         "combined": {
-          "home": 0.7156,
-          "away": 0.2844
+          "home": 0.7116,
+          "away": 0.2884
         },
         "weights": {
           "sportsbook": 0.5,
@@ -2020,8 +2117,8 @@
         }
       },
       "public_pct": {
-        "home": 0.94,
-        "away": 0.06
+        "home": 0.95,
+        "away": 0.05
       },
       "weather": {
         "roof": "dome",
@@ -2100,36 +2197,36 @@
         ]
       },
       "movement": {
-        "since": "2026-12-23T19:26:41+00:00",
-        "home_prob_change": 0.0005,
+        "since": "2026-12-24T07:07:52+00:00",
+        "home_prob_change": -0.004,
         "notable": false,
         "spread_change": 0.0,
         "total_change": 0.0
       },
       "trend": {
-        "points": 19,
+        "points": 20,
         "opened": 0.6396,
         "opened_at": "2026-12-15T10:32+00:00",
-        "now": 0.7156,
-        "since_open": 0.076,
-        "since_24h": -0.0001,
+        "now": 0.7116,
+        "since_open": 0.072,
+        "since_24h": -0.0041,
         "notable": true
       },
       "pick": {
         "team": "NO",
         "name": "New Orleans Saints",
-        "win_probability": 0.7156,
+        "win_probability": 0.7116,
         "confidence": "solid",
         "coin_flip": false,
         "underdog": "ARI",
-        "underdog_win_probability": 0.2844,
+        "underdog_win_probability": 0.2884,
         "live_upset_candidate": false,
         "upset_note": null,
-        "public_pick_pct": 0.94,
-        "leverage": -0.2244,
+        "public_pick_pct": 0.95,
+        "leverage": -0.2384,
         "high_leverage_play": false,
-        "underdog_public_pct": 0.06,
-        "underdog_leverage": 0.2244,
+        "underdog_public_pct": 0.05,
+        "underdog_leverage": 0.2384,
         "high_leverage_underdog": false
       }
     },
@@ -2173,12 +2270,12 @@
         ],
         "moneyline": {
           "home": -146,
-          "away": 123,
-          "avg_hold_pct": 4.18
+          "away": 125,
+          "avg_hold_pct": 4.09
         },
         "fair_moneyline": {
-          "home": -132,
-          "away": 132
+          "home": -133,
+          "away": 133
         },
         "spread": {
           "home": -2.5,
@@ -2192,11 +2289,11 @@
           {
             "ticker": "KXNFLGAME-26DEC27NENYJ-NYJ",
             "team": "NYJ",
-            "yes_bid": 0.57,
-            "yes_ask": 0.58,
-            "no_bid": 0.42,
-            "no_ask": 0.43,
-            "yes_prob": 0.575,
+            "yes_bid": 0.56,
+            "yes_ask": 0.57,
+            "no_bid": 0.43,
+            "no_ask": 0.44,
+            "yes_prob": 0.565,
             "method": "bid_ask_midpoint",
             "volume": null
           },
@@ -2204,10 +2301,10 @@
             "ticker": "KXNFLGAME-26DEC27NENYJ-NE",
             "team": "NE",
             "yes_bid": 0.42,
-            "yes_ask": 0.44,
-            "no_bid": 0.56,
+            "yes_ask": 0.43,
+            "no_bid": 0.57,
             "no_ask": 0.58,
-            "yes_prob": 0.43,
+            "yes_prob": 0.425,
             "method": "bid_ask_midpoint",
             "volume": null
           }
@@ -2216,17 +2313,17 @@
       "polymarket": null,
       "probabilities": {
         "sportsbook_vig_free": {
-          "home": 0.5698,
-          "away": 0.4302
+          "home": 0.5714,
+          "away": 0.4286
         },
         "kalshi": {
-          "home": 0.5721,
-          "away": 0.4279
+          "home": 0.5707,
+          "away": 0.4293
         },
         "polymarket": null,
         "combined": {
-          "home": 0.571,
-          "away": 0.429
+          "home": 0.5711,
+          "away": 0.4289
         },
         "weights": {
           "sportsbook": 0.5,
@@ -2235,10 +2332,18 @@
         }
       },
       "public_pct": {
-        "home": 0.34,
-        "away": 0.66
+        "home": 0.35,
+        "away": 0.65
       },
-      "weather": null,
+      "weather": {
+        "summary": "Overcast",
+        "icon": "☁️",
+        "temp_f": 47,
+        "wind_mph": 8,
+        "precip_pct": 1,
+        "roof": "open",
+        "rough": false
+      },
       "injuries": {
         "home": [
           {
@@ -2277,7 +2382,7 @@
             "name": "TreVeyon Henderson",
             "position": "RB",
             "status": "Injured Reserve",
-            "detail": "Henderson (illness) wasn't present for Wednesday's walkthrough practice, Mark Daniels of MassLive.com reports."
+            "detail": "Henderson (illness, IR) isn't present at practice Thursday, Evan Lazar of the Patriots' official site reports."
           }
         ],
         "qb_watch": [
@@ -2294,36 +2399,36 @@
         ]
       },
       "movement": {
-        "since": "2026-12-23T19:26:41+00:00",
-        "home_prob_change": 0.0251,
+        "since": "2026-12-24T07:07:52+00:00",
+        "home_prob_change": 0.0001,
         "notable": false,
-        "spread_change": -0.5,
-        "total_change": 0.5
+        "spread_change": 0.0,
+        "total_change": 0.0
       },
       "trend": {
-        "points": 17,
+        "points": 18,
         "opened": 0.4657,
         "opened_at": "2026-12-15T10:32+00:00",
-        "now": 0.571,
-        "since_open": 0.1053,
-        "since_24h": 0.027,
+        "now": 0.5711,
+        "since_open": 0.1054,
+        "since_24h": 0.0271,
         "notable": true
       },
       "pick": {
         "team": "NYJ",
         "name": "New York Jets",
-        "win_probability": 0.571,
+        "win_probability": 0.5711,
         "confidence": "lean",
         "coin_flip": false,
         "underdog": "NE",
-        "underdog_win_probability": 0.429,
+        "underdog_win_probability": 0.4289,
         "live_upset_candidate": true,
         "upset_note": "New England Patriots at 42.9% is inside the 42%-49% upset band",
-        "public_pick_pct": 0.34,
-        "leverage": 0.231,
+        "public_pick_pct": 0.35,
+        "leverage": 0.2211,
         "high_leverage_play": true,
-        "underdog_public_pct": 0.66,
-        "underdog_leverage": -0.231,
+        "underdog_public_pct": 0.65,
+        "underdog_leverage": -0.2211,
         "high_leverage_underdog": false
       }
     },
@@ -2366,13 +2471,13 @@
           "bovada"
         ],
         "moneyline": {
-          "home": 138,
-          "away": -162,
-          "avg_hold_pct": 4.06
+          "home": 130,
+          "away": -158,
+          "avg_hold_pct": 4.09
         },
         "fair_moneyline": {
-          "home": 146,
-          "away": -146
+          "home": 142,
+          "away": -142
         },
         "spread": {
           "home": 3.0,
@@ -2410,8 +2515,8 @@
       "polymarket": null,
       "probabilities": {
         "sportsbook_vig_free": {
-          "home": 0.4073,
-          "away": 0.5927
+          "home": 0.4126,
+          "away": 0.5874
         },
         "kalshi": {
           "home": 0.399,
@@ -2419,8 +2524,8 @@
         },
         "polymarket": null,
         "combined": {
-          "home": 0.4031,
-          "away": 0.5969
+          "home": 0.4058,
+          "away": 0.5942
         },
         "weights": {
           "sportsbook": 0.5,
@@ -2429,10 +2534,18 @@
         }
       },
       "public_pct": {
-        "home": 0.16,
-        "away": 0.84
+        "home": 0.2,
+        "away": 0.8
       },
-      "weather": null,
+      "weather": {
+        "summary": "Snow",
+        "icon": "❄️",
+        "temp_f": 36,
+        "wind_mph": 3,
+        "precip_pct": 21,
+        "roof": "open",
+        "rough": false
+      },
       "injuries": {
         "home": [
           {
@@ -2501,36 +2614,36 @@
         ]
       },
       "movement": {
-        "since": "2026-12-23T19:26:41+00:00",
-        "home_prob_change": 0.0005,
+        "since": "2026-12-24T07:07:52+00:00",
+        "home_prob_change": 0.0027,
         "notable": false,
         "spread_change": 0.0,
         "total_change": 0.0
       },
       "trend": {
-        "points": 18,
+        "points": 19,
         "opened": 0.5572,
         "opened_at": "2026-12-15T20:03+00:00",
-        "now": 0.4031,
-        "since_open": -0.1541,
-        "since_24h": 0.0,
+        "now": 0.4058,
+        "since_open": -0.1514,
+        "since_24h": 0.0027,
         "notable": true
       },
       "pick": {
         "team": "CAR",
         "name": "Carolina Panthers",
-        "win_probability": 0.5969,
+        "win_probability": 0.5942,
         "confidence": "lean",
         "coin_flip": false,
         "underdog": "PIT",
-        "underdog_win_probability": 0.4031,
+        "underdog_win_probability": 0.4058,
         "live_upset_candidate": false,
         "upset_note": null,
-        "public_pick_pct": 0.84,
-        "leverage": -0.2431,
+        "public_pick_pct": 0.8,
+        "leverage": -0.2058,
         "high_leverage_play": false,
-        "underdog_public_pct": 0.16,
-        "underdog_leverage": 0.2431,
+        "underdog_public_pct": 0.2,
+        "underdog_leverage": 0.2058,
         "high_leverage_underdog": true
       }
     },
@@ -2574,12 +2687,12 @@
         ],
         "moneyline": {
           "home": -165,
-          "away": 138,
-          "avg_hold_pct": 4.03
+          "away": 135,
+          "avg_hold_pct": 4.06
         },
         "fair_moneyline": {
-          "home": -149,
-          "away": 149
+          "home": -148,
+          "away": 148
         },
         "spread": {
           "home": -3.0,
@@ -2617,8 +2730,8 @@
       "polymarket": null,
       "probabilities": {
         "sportsbook_vig_free": {
-          "home": 0.5977,
-          "away": 0.4023
+          "home": 0.597,
+          "away": 0.403
         },
         "kalshi": {
           "home": 0.5891,
@@ -2626,8 +2739,8 @@
         },
         "polymarket": null,
         "combined": {
-          "home": 0.5934,
-          "away": 0.4066
+          "home": 0.5931,
+          "away": 0.4069
         },
         "weights": {
           "sportsbook": 0.5,
@@ -2636,10 +2749,18 @@
         }
       },
       "public_pct": {
-        "home": 0.46,
-        "away": 0.54
+        "home": 0.43,
+        "away": 0.57
       },
-      "weather": null,
+      "weather": {
+        "summary": "Overcast",
+        "icon": "☁️",
+        "temp_f": 42,
+        "wind_mph": 9,
+        "precip_pct": 3,
+        "roof": "open",
+        "rough": false
+      },
       "injuries": {
         "home": [
           {
@@ -2665,36 +2786,36 @@
         "qb_watch": null
       },
       "movement": {
-        "since": "2026-12-23T19:26:41+00:00",
-        "home_prob_change": 0.0002,
+        "since": "2026-12-24T07:07:52+00:00",
+        "home_prob_change": -0.0003,
         "notable": false,
         "spread_change": 0.0,
         "total_change": 0.0
       },
       "trend": {
-        "points": 19,
+        "points": 20,
         "opened": 0.5312,
         "opened_at": "2026-12-15T10:32+00:00",
-        "now": 0.5934,
-        "since_open": 0.0622,
-        "since_24h": 0.0206,
+        "now": 0.5931,
+        "since_open": 0.0619,
+        "since_24h": 0.0203,
         "notable": true
       },
       "pick": {
         "team": "BAL",
         "name": "Baltimore Ravens",
-        "win_probability": 0.5934,
+        "win_probability": 0.5931,
         "confidence": "lean",
         "coin_flip": false,
         "underdog": "CLE",
-        "underdog_win_probability": 0.4066,
+        "underdog_win_probability": 0.4069,
         "live_upset_candidate": false,
         "upset_note": null,
-        "public_pick_pct": 0.46,
-        "leverage": 0.1334,
-        "high_leverage_play": false,
-        "underdog_public_pct": 0.54,
-        "underdog_leverage": -0.1334,
+        "public_pick_pct": 0.43,
+        "leverage": 0.1631,
+        "high_leverage_play": true,
+        "underdog_public_pct": 0.57,
+        "underdog_leverage": -0.1631,
         "high_leverage_underdog": false
       }
     },
@@ -2739,11 +2860,11 @@
         "moneyline": {
           "home": -155,
           "away": 132,
-          "avg_hold_pct": 4.1
+          "avg_hold_pct": 4.13
         },
         "fair_moneyline": {
-          "home": -140,
-          "away": 140
+          "home": -141,
+          "away": 141
         },
         "spread": {
           "home": -3.0,
@@ -2757,11 +2878,11 @@
           {
             "ticker": "KXNFLGAME-26DEC27TENLV-LV",
             "team": "LV",
-            "yes_bid": 0.58,
-            "yes_ask": 0.59,
-            "no_bid": 0.41,
-            "no_ask": 0.42,
-            "yes_prob": 0.585,
+            "yes_bid": 0.59,
+            "yes_ask": 0.6,
+            "no_bid": 0.4,
+            "no_ask": 0.41,
+            "yes_prob": 0.595,
             "method": "bid_ask_midpoint",
             "volume": null
           },
@@ -2781,17 +2902,17 @@
       "polymarket": null,
       "probabilities": {
         "sportsbook_vig_free": {
-          "home": 0.5839,
-          "away": 0.4161
+          "home": 0.5857,
+          "away": 0.4143
         },
         "kalshi": {
-          "home": 0.585,
-          "away": 0.415
+          "home": 0.5891,
+          "away": 0.4109
         },
         "polymarket": null,
         "combined": {
-          "home": 0.5844,
-          "away": 0.4156
+          "home": 0.5874,
+          "away": 0.4126
         },
         "weights": {
           "sportsbook": 0.5,
@@ -2800,8 +2921,8 @@
         }
       },
       "public_pct": {
-        "home": 0.83,
-        "away": 0.17
+        "home": 0.86,
+        "away": 0.14
       },
       "weather": {
         "roof": "dome",
@@ -2838,36 +2959,36 @@
         "qb_watch": null
       },
       "movement": {
-        "since": "2026-12-23T19:26:41+00:00",
-        "home_prob_change": 0.0031,
+        "since": "2026-12-24T07:07:52+00:00",
+        "home_prob_change": 0.003,
         "notable": false,
         "spread_change": 0.0,
         "total_change": 0.0
       },
       "trend": {
-        "points": 20,
+        "points": 21,
         "opened": 0.5876,
         "opened_at": "2026-12-15T10:32+00:00",
-        "now": 0.5844,
-        "since_open": -0.0032,
-        "since_24h": 0.0034,
+        "now": 0.5874,
+        "since_open": -0.0002,
+        "since_24h": 0.0064,
         "notable": false
       },
       "pick": {
         "team": "LV",
         "name": "Las Vegas Raiders",
-        "win_probability": 0.5844,
+        "win_probability": 0.5874,
         "confidence": "lean",
         "coin_flip": false,
         "underdog": "TEN",
-        "underdog_win_probability": 0.4156,
+        "underdog_win_probability": 0.4126,
         "live_upset_candidate": false,
         "upset_note": null,
-        "public_pick_pct": 0.83,
-        "leverage": -0.2456,
+        "public_pick_pct": 0.86,
+        "leverage": -0.2726,
         "high_leverage_play": false,
-        "underdog_public_pct": 0.17,
-        "underdog_leverage": 0.2456,
+        "underdog_public_pct": 0.14,
+        "underdog_leverage": 0.2726,
         "high_leverage_underdog": true
       }
     },
@@ -2910,13 +3031,13 @@
           "bovada"
         ],
         "moneyline": {
-          "home": 149,
+          "home": 150,
           "away": -175,
-          "avg_hold_pct": 3.99
+          "avg_hold_pct": 4.01
         },
         "fair_moneyline": {
-          "home": 158,
-          "away": -158
+          "home": 159,
+          "away": -159
         },
         "spread": {
           "home": 3.0,
@@ -2954,8 +3075,8 @@
       "polymarket": null,
       "probabilities": {
         "sportsbook_vig_free": {
-          "home": 0.3875,
-          "away": 0.6125
+          "home": 0.3864,
+          "away": 0.6136
         },
         "kalshi": {
           "home": 0.3812,
@@ -2963,8 +3084,8 @@
         },
         "polymarket": null,
         "combined": {
-          "home": 0.3843,
-          "away": 0.6157
+          "home": 0.3838,
+          "away": 0.6162
         },
         "weights": {
           "sportsbook": 0.5,
@@ -2976,7 +3097,15 @@
         "home": 0.1,
         "away": 0.9
       },
-      "weather": null,
+      "weather": {
+        "summary": "Overcast",
+        "icon": "☁️",
+        "temp_f": 48,
+        "wind_mph": 9,
+        "precip_pct": 0,
+        "roof": "open",
+        "rough": false
+      },
       "injuries": {
         "home": [
           {
@@ -3009,43 +3138,43 @@
         "qb_watch": null
       },
       "movement": {
-        "since": "2026-12-23T19:26:41+00:00",
-        "home_prob_change": 0.0005,
+        "since": "2026-12-24T07:07:52+00:00",
+        "home_prob_change": -0.0005,
         "notable": false,
         "spread_change": 0.0,
         "total_change": 0.0
       },
       "trend": {
-        "points": 20,
+        "points": 21,
         "opened": 0.4106,
         "opened_at": "2026-12-15T10:32+00:00",
-        "now": 0.3843,
-        "since_open": -0.0263,
-        "since_24h": 0.0016,
+        "now": 0.3838,
+        "since_open": -0.0268,
+        "since_24h": 0.0011,
         "notable": false
       },
       "pick": {
         "team": "KC",
         "name": "Kansas City Chiefs",
-        "win_probability": 0.3843,
+        "win_probability": 0.3838,
         "confidence": "upset",
         "coin_flip": false,
         "underdog": "SF",
-        "underdog_win_probability": 0.6157,
+        "underdog_win_probability": 0.6162,
         "live_upset_candidate": false,
         "upset_note": null,
         "public_pick_pct": 0.1,
-        "leverage": 0.2843,
+        "leverage": 0.2838,
         "high_leverage_play": true,
         "underdog_public_pct": 0.9,
-        "underdog_leverage": -0.2843,
+        "underdog_leverage": -0.2838,
         "high_leverage_underdog": false,
         "optimizer_flip": true,
         "optimizer": {
-          "rank": 1,
+          "rank": 2,
           "chalk_team": "SF",
-          "chalk_win_probability": 0.6157,
-          "expected_wins_cost": 0.2314
+          "chalk_win_probability": 0.6162,
+          "expected_wins_cost": 0.2324
         }
       }
     },
@@ -3088,13 +3217,13 @@
           "bovada"
         ],
         "moneyline": {
-          "home": 175,
-          "away": -210,
-          "avg_hold_pct": 3.98
+          "home": 171,
+          "away": -200,
+          "avg_hold_pct": 4.05
         },
         "fair_moneyline": {
-          "home": 184,
-          "away": -184
+          "home": 182,
+          "away": -182
         },
         "spread": {
           "home": 3.5,
@@ -3119,11 +3248,11 @@
           {
             "ticker": "KXNFLGAME-26DEC27JACDAL-JAC",
             "team": "JAX",
-            "yes_bid": 0.64,
+            "yes_bid": 0.63,
             "yes_ask": 0.65,
             "no_bid": 0.35,
-            "no_ask": 0.36,
-            "yes_prob": 0.645,
+            "no_ask": 0.37,
+            "yes_prob": 0.64,
             "method": "bid_ask_midpoint",
             "volume": null
           }
@@ -3132,17 +3261,17 @@
       "polymarket": null,
       "probabilities": {
         "sportsbook_vig_free": {
-          "home": 0.3521,
-          "away": 0.6479
+          "home": 0.3545,
+          "away": 0.6455
         },
         "kalshi": {
-          "home": 0.355,
-          "away": 0.645
+          "home": 0.3568,
+          "away": 0.6432
         },
         "polymarket": null,
         "combined": {
-          "home": 0.3536,
-          "away": 0.6464
+          "home": 0.3556,
+          "away": 0.6444
         },
         "weights": {
           "sportsbook": 0.5,
@@ -3151,10 +3280,18 @@
         }
       },
       "public_pct": {
-        "home": 0.07,
-        "away": 0.93
+        "home": 0.06,
+        "away": 0.94
       },
-      "weather": null,
+      "weather": {
+        "summary": "Clear",
+        "icon": "☀️",
+        "temp_f": 54,
+        "wind_mph": 8,
+        "precip_pct": 0,
+        "roof": "retractable",
+        "rough": true
+      },
       "injuries": {
         "home": [
           {
@@ -3205,7 +3342,7 @@
             "name": "Zach Durfee",
             "position": "DE",
             "status": "Injured Reserve",
-            "detail": "The Jaguars opened Durfee's (upper body) 21-day practice window to return from injured reserve."
+            "detail": "The Jaguars opened Durfee's 21-day practice window Wednesday."
           }
         ],
         "qb_watch": [
@@ -3222,43 +3359,43 @@
         ]
       },
       "movement": {
-        "since": "2026-12-23T19:26:41+00:00",
-        "home_prob_change": 0.0109,
+        "since": "2026-12-24T07:07:52+00:00",
+        "home_prob_change": 0.002,
         "notable": false,
-        "spread_change": -0.5,
+        "spread_change": 0.0,
         "total_change": 0.0
       },
       "trend": {
-        "points": 20,
+        "points": 21,
         "opened": 0.4444,
         "opened_at": "2026-12-15T10:32+00:00",
-        "now": 0.3536,
-        "since_open": -0.0908,
-        "since_24h": 0.0117,
+        "now": 0.3556,
+        "since_open": -0.0888,
+        "since_24h": 0.0137,
         "notable": true
       },
       "pick": {
         "team": "DAL",
         "name": "Dallas Cowboys",
-        "win_probability": 0.3536,
+        "win_probability": 0.3556,
         "confidence": "upset",
         "coin_flip": false,
         "underdog": "JAX",
-        "underdog_win_probability": 0.6464,
+        "underdog_win_probability": 0.6444,
         "live_upset_candidate": false,
         "upset_note": null,
-        "public_pick_pct": 0.07,
-        "leverage": 0.2836,
+        "public_pick_pct": 0.06,
+        "leverage": 0.2956,
         "high_leverage_play": true,
-        "underdog_public_pct": 0.93,
-        "underdog_leverage": -0.2836,
+        "underdog_public_pct": 0.94,
+        "underdog_leverage": -0.2956,
         "high_leverage_underdog": false,
         "optimizer_flip": true,
         "optimizer": {
-          "rank": 2,
+          "rank": 1,
           "chalk_team": "JAX",
-          "chalk_win_probability": 0.6464,
-          "expected_wins_cost": 0.2928
+          "chalk_win_probability": 0.6444,
+          "expected_wins_cost": 0.2888
         }
       }
     },
@@ -3301,13 +3438,13 @@
           "bovada"
         ],
         "moneyline": {
-          "home": -275,
-          "away": 220,
-          "avg_hold_pct": 4.24
+          "home": -277,
+          "away": 225,
+          "avg_hold_pct": 4.19
         },
         "fair_moneyline": {
-          "home": -234,
-          "away": 234
+          "home": -239,
+          "away": 239
         },
         "spread": {
           "home": -6.0,
@@ -3345,8 +3482,8 @@
       "polymarket": null,
       "probabilities": {
         "sportsbook_vig_free": {
-          "home": 0.7008,
-          "away": 0.2992
+          "home": 0.7049,
+          "away": 0.2951
         },
         "kalshi": {
           "home": 0.715,
@@ -3354,8 +3491,8 @@
         },
         "polymarket": null,
         "combined": {
-          "home": 0.7079,
-          "away": 0.2921
+          "home": 0.71,
+          "away": 0.29
         },
         "weights": {
           "sportsbook": 0.5,
@@ -3439,36 +3576,36 @@
         ]
       },
       "movement": {
-        "since": "2026-12-23T19:26:41+00:00",
-        "home_prob_change": 0.0002,
+        "since": "2026-12-24T07:07:52+00:00",
+        "home_prob_change": 0.0021,
         "notable": false,
-        "spread_change": -0.5,
+        "spread_change": 0.0,
         "total_change": 0.0
       },
       "trend": {
-        "points": 21,
+        "points": 22,
         "opened": 0.6382,
         "opened_at": "2026-12-15T10:32+00:00",
-        "now": 0.7079,
-        "since_open": 0.0697,
-        "since_24h": 0.002,
+        "now": 0.71,
+        "since_open": 0.0718,
+        "since_24h": 0.0041,
         "notable": true
       },
       "pick": {
         "team": "DET",
         "name": "Detroit Lions",
-        "win_probability": 0.7079,
+        "win_probability": 0.71,
         "confidence": "solid",
         "coin_flip": false,
         "underdog": "NYG",
-        "underdog_win_probability": 0.2921,
+        "underdog_win_probability": 0.29,
         "live_upset_candidate": false,
         "upset_note": null,
         "public_pick_pct": 0.98,
-        "leverage": -0.2721,
+        "leverage": -0.27,
         "high_leverage_play": false,
         "underdog_public_pct": 0.02,
-        "underdog_leverage": 0.2721,
+        "underdog_leverage": 0.27,
         "high_leverage_underdog": false
       }
     }
